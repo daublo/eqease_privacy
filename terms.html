@@ -3,525 +3,237 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EQEase - Nutzungsbedingungen / Terms of Use</title>
-  <meta name="description" content="Nutzungsbedingungen und Terms of Use der App EQEase.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>EQEase · Nutzungsbedingungen für EQEase · EQEase terms of use · Conditions d’utilisation d’EQEase</title>
+  <link rel="alternate" hreflang="de" href="https://daublo.github.io/eqease_privacy/terms.html?lang=de">
+<link rel="alternate" hreflang="en" href="https://daublo.github.io/eqease_privacy/terms.html?lang=en">
+<link rel="alternate" hreflang="fr" href="https://daublo.github.io/eqease_privacy/terms.html?lang=fr">
   <style>
-    :root {
-      --bg: #f6f7fb;
-      --card: #ffffff;
-      --text: #1d2433;
-      --muted: #5f6b7a;
-      --line: #e1e5ee;
-      --accent: #0d6f6b;
-      --accent-soft: #e3f3f1;
-      --max: 980px;
-    }
-
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: linear-gradient(180deg, #f9fafc 0%, var(--bg) 100%);
-      color: var(--text);
-      line-height: 1.55;
-    }
-
-    .wrap {
-      width: min(var(--max), 100% - 2rem);
-      margin: 2rem auto 4rem;
-    }
-
-    .hero {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 1.25rem 1.25rem 1rem;
-      box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
-    }
-
-    h1 {
-      margin: 0 0 0.5rem;
-      font-size: clamp(1.35rem, 2.2vw, 2rem);
-      line-height: 1.2;
-    }
-
-    .sub {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .switcher {
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-      margin-top: 1rem;
-    }
-
-    .switcher button {
-      border: 1px solid var(--line);
-      background: #fff;
-      color: var(--text);
-      border-radius: 999px;
-      padding: 0.45rem 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .switcher button[aria-pressed="true"] {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 1.25rem;
-      margin-top: 1rem;
-    }
-
-    h2 { margin-top: 1.5rem; font-size: 1.12rem; }
-    h3 { margin-top: 1.15rem; font-size: 1rem; }
-    p, ul { margin: 0.5rem 0; }
-    ul { padding-left: 1.1rem; }
-    a { color: var(--accent); }
-
-    .muted { color: var(--muted); }
-    .lang { display: none; }
-    .lang.active { display: block; }
-
-    .footer {
-      margin-top: 1rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
+    :root { color-scheme:light; --ink:#172539; --red:#ad2a24; --paper:#fff; --line:#e4e6e9; --muted:#526071 }
+    * { box-sizing:border-box }
+    body { font:1.04rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; background:#faf6f0; color:var(--ink); margin:0; overflow-wrap:anywhere }
+    h1,h2 { text-wrap:balance; letter-spacing:-.025em; line-height:1.2; hyphens:auto }
+    h1 { font-family:Georgia,serif; font-size:clamp(2rem,4vw,3rem); margin:1.1em 0 .4em }
+    h2 { font-size:clamp(1.25rem,2.4vw,1.52rem); margin:1.8em 0 .65em; scroll-margin-top:1.5rem }
+    a { color:var(--red); text-underline-offset:.18em }
+    a:hover,summary:hover { color:#731d1a }
+    :focus-visible { outline:3px solid #14529b; outline-offset:3px }
+    header,main { max-width:55rem; margin:auto; padding:0 1rem }
+    header,.languages,.crumbs,footer { display:flex; flex-wrap:wrap; align-items:center; gap:.3rem 1rem }
+    header { justify-content:space-between; padding-block:1.2rem }
+    .brand { display:flex; align-items:center; font-weight:850; letter-spacing:-.04em; font-size:1.45rem; color:var(--ink); text-decoration:none }
+    .brand span { color:var(--red) }
+    .languages { gap:.15rem }
+    .languages a { font-size:.88rem; font-weight:650; color:var(--ink); padding:.58rem .75rem; border-radius:2rem; text-decoration:none }
+    .languages [aria-current] { background:var(--ink); color:#fff }
+    article { padding:clamp(1.25rem,5vw,4rem); border:1px solid var(--line); background:var(--paper); border-radius:1.5rem; margin:0 0 3rem }
+    .crumbs,footer { font-size:.9rem; font-weight:600 }
+    .crumbs a,footer a { padding-block:.35rem }
+    .date { font-size:.94rem; color:var(--muted) }
+    details { background:#f7f5f1; padding:.7rem 1rem; border-radius:.8rem }
+    details nav { display:grid; gap:.45rem; padding:.8rem 0 }
+    summary { font-weight:650; cursor:pointer }
+    ul { padding-inline-start:1.4rem }
+    li { margin:.6em 0 }
+    li::marker { color:var(--red) }
+    footer { border-top:1px solid var(--line); margin-top:2rem; padding-top:1rem }
+    @media(max-width:34rem) { header { justify-content:center } article { padding:1.15rem } main { padding:0 .55rem } }
+    @media print { header,details,.crumbs,footer { display:none } body,article { background:white; border:0; padding:0; font-size:11pt } h2 { break-after:avoid } }
   </style>
 </head>
-<body>
-  <main class="wrap">
-    <section class="hero">
-      <h1>EQEase - Nutzungsbedingungen / Terms of Use</h1>
-      <p class="sub">Diese Seite entspricht inhaltlich den Nutzungsbedingungen in der App EQEase.</p>
-      <div class="switcher" role="tablist" aria-label="Language switcher">
-        <button type="button" data-lang="de" aria-pressed="true">Deutsch</button>
-        <button type="button" data-lang="en" aria-pressed="false">English</button>
-        <button type="button" data-lang="fr" aria-pressed="false">Francais</button>
-      </div>
-    </section>
-
-    <section class="card lang active" data-lang="de">
-      <h2>Stand: 15.02.2026</h2>
-
-      <h2>1. Anbieter und Geltungsbereich</h2>
-      <p>Diese Nutzungsbedingungen gelten fuer die mobile App <strong>EQEase</strong> sowie alle damit verbundenen Dienste, Inhalte und Funktionen (zusammen "App").</p>
-      <p>Anbieter im Sinne dieser Bedingungen ist:</p>
-      <p><strong>Louis Daub</strong><br>Muensterstr. 51, 88662 Ueberlingen, Deutschland<br><a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
-      <p>Mit Installation, Zugriff oder Nutzung der App stimmst du diesen Bedingungen zu. Wenn du den Bedingungen nicht zustimmst, darfst du die App nicht nutzen.</p>
-
-      <h2>2. Leistungsbeschreibung</h2>
-      <p>Die App unterstuetzt bei der Vorbereitung auf EQE-bezogene Inhalte durch Lernpfade, Fragen, Fallbeispiele, Statistiken, soziale Funktionen und optionale In-App-Kaeufe.</p>
-      <ul>
-        <li>Die App dient Lernzwecken und stellt keine Rechtsberatung dar.</li>
-        <li>Es wird kein bestimmter Lernerfolg, Pruefungserfolg oder ein bestimmtes Ergebnis garantiert.</li>
-      </ul>
-
-      <h2>3. Registrierung, Account und Sicherheit</h2>
-      <ul>
-        <li>Einige Funktionen setzen ein Nutzerkonto voraus (z. B. Login via Apple, Google oder E-Mail).</li>
-        <li>Du bist verpflichtet, korrekte und aktuelle Angaben zu machen.</li>
-        <li>Du bist fuer die Vertraulichkeit deiner Zugangsdaten und saemtliche Aktivitaeten ueber deinen Account verantwortlich.</li>
-        <li>Bei Verdacht auf Missbrauch musst du uns unverzueglich informieren.</li>
-      </ul>
-
-      <h2>4. Lizenz und geistiges Eigentum</h2>
-      <p>Vorbehaltlich deiner Einhaltung dieser Bedingungen erhaeltst du eine beschraenkte, nicht ausschliessliche, nicht uebertragbare, widerrufliche Lizenz zur privaten, nicht-kommerziellen Nutzung der App.</p>
-      <ul>
-        <li>Alle Rechte an der App, dem Quell-/Objektcode, Design, Texten, Lerninhalten, Marken und Datenbanken verbleiben beim Anbieter oder den jeweiligen Rechteinhabern.</li>
-        <li>Unzulaessig sind insbesondere: Kopieren, Reverse Engineering (soweit nicht zwingend gesetzlich erlaubt), Weiterverkauf, Unterlizenzierung, Vermietung, oeffentliche Zugaenglichmachung und missbraeuchliche Nutzung.</li>
-      </ul>
-
-      <h2>5. Nutzerinhalte und Feedback</h2>
-      <p>Wenn du Inhalte, Feedback oder Verbesserungsvorschlaege uebermittelst, raeumst du uns fuer den gesetzlich zulaessigen Umfang ein nicht-ausschliessliches, zeitlich und raeumlich unbeschraenktes, unentgeltliches Nutzungsrecht ein, um diese Inhalte zur Bereitstellung, Verbesserung und Weiterentwicklung der App zu verwenden.</p>
-      <ul>
-        <li>Du sicherst zu, dass uebermittelte Inhalte keine Rechte Dritter verletzen und rechtmaessig sind.</li>
-        <li>Wir duerfen rechtswidrige oder missbraeuchliche Inhalte entfernen.</li>
-      </ul>
-
-      <h2>6. Unzulaessige Nutzung</h2>
-      <ul>
-        <li>Nutzung der App in rechtswidriger Weise oder unter Verstoss gegen geltendes Recht.</li>
-        <li>Umgehung von Sicherheits- oder Zugriffsbeschraenkungen.</li>
-        <li>Automatisiertes Scraping, massenhaftes Auslesen oder Stoerung der Infrastruktur.</li>
-        <li>Verbreitung von Schadsoftware, Spam oder betruegerischen Inhalten.</li>
-        <li>Verletzung von Rechten Dritter (insbesondere Urheber-, Marken-, Persoenlichkeitsrechte).</li>
-      </ul>
-
-      <h2>7. In-App-Kaeufe, Abonnements und Abrechnung</h2>
-      <p>Digitale Produkte und Abonnements werden ueber Apples In-App-Purchase-System bereitgestellt.</p>
-      <h3>7.1 Allgemein</h3>
-      <ul>
-        <li>Kaeufe werden ueber deinen Apple-ID-Account abgerechnet.</li>
-        <li>Es gelten zusaetzlich die Apple Media Services Terms sowie die Apple Standard-EULA:<br>
-          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>
-        </li>
-      </ul>
-      <h3>7.2 Auto-renewable Subscription (Plus)</h3>
-      <ul>
-        <li>Das Plus-Abo verlaengert sich automatisch, sofern es nicht spaetestens 24 Stunden vor Ende der laufenden Periode gekuendigt wird.</li>
-        <li>Die Belastung fuer die Verlaengerung erfolgt innerhalb der letzten 24 Stunden vor Ende der laufenden Periode.</li>
-        <li>Verwaltung und Kuendigung erfolgen in den Account-Einstellungen deines Apple-Accounts:<br>
-          <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener noreferrer">https://apps.apple.com/account/subscriptions</a>
-        </li>
-        <li>Restore-Funktion ("Kaeufe wiederherstellen") steht in der App zur Verfuegung.</li>
-      </ul>
-      <h3>7.3 Preise, Tests, Rueckerstattungen</h3>
-      <ul>
-        <li>Es gelten die im Kaufdialog in deiner Region angezeigten Preise und Waehrungen.</li>
-        <li>Kostenlose Testphasen oder Angebotszeiträume richten sich nach dem aktuell im App Store angezeigten Angebot.</li>
-        <li>Rueckerstattungen werden, soweit vertraglich und gesetzlich vorgesehen, ueber Apple abgewickelt.</li>
-      </ul>
-
-      <h2>8. Verfuegbarkeit, Aenderungen, Wartung</h2>
-      <ul>
-        <li>Wir bemuehen uns um eine hohe Verfuegbarkeit, schulden aber keine unterbrechungsfreie Erreichbarkeit.</li>
-        <li>Wartung, Updates, Weiterentwicklungen oder sicherheitsbedingte Einschraenkungen sind jederzeit moeglich.</li>
-        <li>Wir koennen Funktionen anpassen, erweitern oder entfernen, soweit dies fuer Betrieb, Sicherheit oder Weiterentwicklung erforderlich ist.</li>
-      </ul>
-
-      <h2>9. Gewaehrleistung und Haftung</h2>
-      <p>Es gelten die gesetzlichen Vorschriften mit folgenden Klarstellungen:</p>
-      <ul>
-        <li>Bei unentgeltlichen Leistungen haften wir nur fuer Vorsatz und grobe Fahrlaessigkeit, soweit gesetzlich zulaessig.</li>
-        <li>Bei entgeltlichen Leistungen haften wir unbeschraenkt bei Vorsatz, grober Fahrlaessigkeit, bei Verletzung von Leben, Koerper oder Gesundheit sowie nach zwingendem Produkthaftungsrecht.</li>
-        <li>Bei leicht fahrlaessiger Verletzung wesentlicher Vertragspflichten ist die Haftung auf den vertragstypisch vorhersehbaren Schaden begrenzt.</li>
-        <li>Im Uebrigen ist die Haftung ausgeschlossen, soweit gesetzlich zulaessig.</li>
-      </ul>
-
-      <h2>10. Drittanbieter und externe Dienste</h2>
-      <p>Die App nutzt Dienste Dritter (z. B. Apple, Firebase/Google, Google Sign-In, AdMob). Fuer diese Dienste koennen zusaetzliche Bedingungen der jeweiligen Anbieter gelten.</p>
-      <ul>
-        <li>Apple ist nicht verpflichtet, Wartungs- oder Supportleistungen fuer die App zu erbringen.</li>
-        <li>Apple uebernimmt keine Verantwortung fuer Produktansprueche in Bezug auf die App, soweit gesetzlich zulaessig.</li>
-      </ul>
-
-      <h2>11. Datenschutz</h2>
-      <p>Informationen zur Verarbeitung personenbezogener Daten findest du in der Datenschutzerklaerung:</p>
-      <p><a href="./privacy.html">Datenschutzerklaerung / Privacy Policy</a></p>
-
-      <h2>12. Sperrung und Beendigung</h2>
-      <ul>
-        <li>Du kannst die Nutzung jederzeit beenden (z. B. durch Deinstallation oder Account-Loeschung).</li>
-        <li>Wir koennen den Zugang bei schwerwiegenden oder wiederholten Verstoessen gegen diese Bedingungen sperren oder beenden.</li>
-        <li>Eine Beendigung dieser Bedingungen hat keinen automatischen Einfluss auf laufende Apple-Abonnements; diese muessen separat in Apple-Account-Einstellungen gekuendigt werden.</li>
-      </ul>
-
-      <h2>13. Aenderungen dieser Bedingungen</h2>
-      <p>Wir koennen diese Bedingungen mit Wirkung fuer die Zukunft anpassen, insbesondere bei Rechtsaenderungen, Sicherheitsanforderungen, technischen Weiterentwicklungen oder Erweiterungen der App.</p>
-      <p>Die jeweils aktuelle Fassung ist in der App und auf dieser Seite abrufbar.</p>
-
-      <h2>14. Anwendbares Recht und Gerichtsstand</h2>
-      <ul>
-        <li>Es gilt deutsches Recht unter Ausschluss des UN-Kaufrechts (CISG).</li>
-        <li>Wenn du Verbraucher bist, bleiben zwingende Verbraucherschutzvorschriften deines gewoehnlichen Aufenthaltslands unberuehrt.</li>
-        <li>Ist der Nutzer Kaufmann oder hat keinen allgemeinen Gerichtsstand in Deutschland, ist ausschliesslicher Gerichtsstand - soweit zulaessig - der Sitz des Anbieters.</li>
-      </ul>
-
-      <h2>15. Salvatorische Klausel</h2>
-      <p>Sollte eine Bestimmung dieser Bedingungen ganz oder teilweise unwirksam sein oder werden, bleibt die Wirksamkeit der uebrigen Bestimmungen unberuehrt.</p>
-
-      <h2>16. Apple als Drittbeguenstigter</h2>
-      <p>Du erkennst an, dass Apple und die Apple-Tochtergesellschaften Drittbeguenstigte dieser Nutzungsbedingungen sind und berechtigt sind, diese Bedingungen dir gegenueber durchzusetzen.</p>
-
-      <h2>17. Kontakt</h2>
-      <p>Fragen zu diesen Nutzungsbedingungen: <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
-    </section>
-
-    <section class="card lang" data-lang="en">
-      <h2>Last updated: 2026-02-15</h2>
-
-      <h2>1. Provider and scope</h2>
-      <p>These Terms of Use apply to the mobile app <strong>EQEase</strong> and all related services, content, and features (collectively, the "App").</p>
-      <p>Provider:</p>
-      <p><strong>Louis Daub</strong><br>Muensterstr. 51, 88662 Ueberlingen, Germany<br><a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
-      <p>By installing, accessing, or using the App, you agree to these Terms. If you do not agree, you must not use the App.</p>
-
-      <h2>2. Service description</h2>
-      <p>The App supports EQE-related preparation through learning paths, questions, case studies, analytics, social features, and optional in-app purchases.</p>
-      <ul>
-        <li>The App is provided for learning purposes and does not constitute legal advice.</li>
-        <li>No specific learning outcome or exam result is guaranteed.</li>
-      </ul>
-
-      <h2>3. Registration, account, and security</h2>
-      <ul>
-        <li>Some features require an account (e.g., Sign in with Apple, Google, or email).</li>
-        <li>You must provide accurate and up-to-date information.</li>
-        <li>You are responsible for safeguarding your credentials and all activity under your account.</li>
-        <li>You must notify us without undue delay if you suspect unauthorized access.</li>
-      </ul>
-
-      <h2>4. License and intellectual property</h2>
-      <p>Subject to compliance with these Terms, you receive a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial purposes.</p>
-      <ul>
-        <li>All rights in and to the App, code, design, text, learning content, marks, and databases remain with the provider or relevant rights holders.</li>
-        <li>Except where mandatory law permits, you may not copy, reverse engineer, resell, sublicense, rent, distribute, or publicly make available the App or its content.</li>
-      </ul>
-
-      <h2>5. User content and feedback</h2>
-      <p>If you submit content, feedback, or suggestions, you grant us a non-exclusive, worldwide, royalty-free license to use such submissions to operate, maintain, improve, and further develop the App, to the extent permitted by law.</p>
-      <ul>
-        <li>You represent that your submissions are lawful and do not infringe third-party rights.</li>
-        <li>We may remove illegal or abusive content.</li>
-      </ul>
-
-      <h2>6. Prohibited use</h2>
-      <ul>
-        <li>Using the App unlawfully or in violation of applicable law.</li>
-        <li>Bypassing security features or access controls.</li>
-        <li>Automated scraping, bulk extraction, or service disruption attempts.</li>
-        <li>Distributing malware, spam, or fraudulent content.</li>
-        <li>Infringing third-party rights (including IP and personality rights).</li>
-      </ul>
-
-      <h2>7. In-app purchases, subscriptions, and billing</h2>
-      <p>Digital products and subscriptions are provided via Apple's in-app purchase system.</p>
-      <h3>7.1 General</h3>
-      <ul>
-        <li>Payments are charged to your Apple ID account.</li>
-        <li>Apple Media Services Terms and Apple's standard EULA also apply:<br>
-          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>
-        </li>
-      </ul>
-      <h3>7.2 Auto-renewable subscription (Plus)</h3>
-      <ul>
-        <li>The Plus subscription renews automatically unless canceled at least 24 hours before the end of the current period.</li>
-        <li>The renewal charge is made within 24 hours before the current period ends.</li>
-        <li>You can manage or cancel in your Apple account settings:<br>
-          <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener noreferrer">https://apps.apple.com/account/subscriptions</a>
-        </li>
-        <li>A "Restore Purchases" function is available in the App.</li>
-      </ul>
-      <h3>7.3 Pricing, trials, refunds</h3>
-      <ul>
-        <li>Prices and currencies shown in your regional purchase dialog apply.</li>
-        <li>Free trials and promotional offers depend on the App Store listing shown to you at purchase time.</li>
-        <li>Refunds are processed through Apple where contractually or legally applicable.</li>
-      </ul>
-
-      <h2>8. Availability, changes, maintenance</h2>
-      <ul>
-        <li>We strive for high availability but do not guarantee uninterrupted access.</li>
-        <li>Maintenance, updates, and security-related limitations may occur at any time.</li>
-        <li>We may modify, add, or remove features where reasonably required for operation, security, or product evolution.</li>
-      </ul>
-
-      <h2>9. Warranty and liability</h2>
-      <p>Statutory law applies, with the following clarifications:</p>
-      <ul>
-        <li>For free services, liability is limited to intent and gross negligence to the extent permitted by law.</li>
-        <li>For paid services, liability is unlimited for intent, gross negligence, injury to life/body/health, and mandatory product liability.</li>
-        <li>For slight negligence, liability is limited to breaches of essential contractual obligations and to foreseeable typical damages.</li>
-        <li>Otherwise, liability is excluded to the extent permitted by law.</li>
-      </ul>
-
-      <h2>10. Third-party services</h2>
-      <p>The App uses third-party services (e.g., Apple, Firebase/Google, Google Sign-In, AdMob). Additional third-party terms may apply.</p>
-      <ul>
-        <li>Apple has no obligation to provide maintenance or support for the App.</li>
-        <li>Apple is not responsible for product claims relating to the App, to the extent permitted by law.</li>
-      </ul>
-
-      <h2>11. Privacy</h2>
-      <p>See our Privacy Policy for information on personal data processing:</p>
-      <p><a href="./privacy.html">Privacy Policy</a></p>
-
-      <h2>12. Suspension and termination</h2>
-      <ul>
-        <li>You may stop using the App at any time (e.g., uninstall or delete your account).</li>
-        <li>We may suspend or terminate access for serious or repeated violations of these Terms.</li>
-        <li>Termination of these Terms does not automatically cancel Apple subscriptions; cancellation must be done in Apple account settings.</li>
-      </ul>
-
-      <h2>13. Changes to these Terms</h2>
-      <p>We may update these Terms for future effect, in particular due to legal changes, security requirements, technical developments, or feature changes.</p>
-      <p>The current version is available in the App and on this page.</p>
-
-      <h2>14. Governing law and venue</h2>
-      <ul>
-        <li>German law applies, excluding the UN Convention on Contracts for the International Sale of Goods (CISG).</li>
-        <li>If you are a consumer, mandatory consumer protection laws of your country of residence remain unaffected.</li>
-        <li>If legally permissible and the user is a merchant, exclusive venue is the provider's registered seat.</li>
-      </ul>
-
-      <h2>15. Severability</h2>
-      <p>If any provision of these Terms is invalid or unenforceable, the remaining provisions remain in effect.</p>
-
-      <h2>16. Apple as third-party beneficiary</h2>
-      <p>You acknowledge that Apple and Apple's subsidiaries are third-party beneficiaries of these Terms and may enforce these Terms against you.</p>
-
-      <h2>17. Contact</h2>
-      <p>Questions about these Terms: <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
-    </section>
-
-    <section class="card lang" data-lang="fr">
-      <h2>Derniere mise a jour : 15/02/2026</h2>
-
-      <h2>1. Editeur et champ d'application</h2>
-      <p>Les presentes conditions d'utilisation s'appliquent a l'application mobile <strong>EQEase</strong> ainsi qu'a ses services, contenus et fonctionnalites associes (ensemble, "l'App").</p>
-      <p>Editeur :</p>
-      <p><strong>Louis Daub</strong><br>Muensterstr. 51, 88662 Ueberlingen, Allemagne<br><a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
-      <p>En installant, accedant ou utilisant l'App, tu acceptes ces conditions. Si tu n'es pas d'accord, tu ne dois pas utiliser l'App.</p>
-
-      <h2>2. Description du service</h2>
-      <p>L'App aide a la preparation de contenus lies a l'EQE via des parcours d'apprentissage, des questions, des etudes de cas, des statistiques, des fonctions sociales et des achats integres optionnels.</p>
-      <ul>
-        <li>L'App est fournie a des fins d'apprentissage et ne constitue pas un conseil juridique.</li>
-        <li>Aucun resultat d'apprentissage ou d'examen n'est garanti.</li>
-      </ul>
-
-      <h2>3. Inscription, compte et securite</h2>
-      <ul>
-        <li>Certaines fonctions necessitent un compte (par ex. connexion Apple, Google ou e-mail).</li>
-        <li>Tu dois fournir des informations exactes et a jour.</li>
-        <li>Tu es responsable de la confidentialite de tes identifiants et de l'activite de ton compte.</li>
-        <li>Tu dois nous informer sans retard en cas de suspicion d'acces non autorise.</li>
-      </ul>
-
-      <h2>4. Licence et propriete intellectuelle</h2>
-      <p>Sous reserve du respect de ces conditions, tu obtiens une licence limitee, non exclusive, non transferable et revocable pour utiliser l'App a titre personnel et non commercial.</p>
-      <ul>
-        <li>Tous les droits sur l'App, le code, le design, les textes, les contenus d'apprentissage, les marques et bases de donnees restent la propriete de l'editeur ou des titulaires de droits concernes.</li>
-        <li>Sauf autorisation legale imperative, il est interdit de copier, retro-concevoir, revendre, sous-licencier, louer, distribuer ou mettre publiquement a disposition l'App ou ses contenus.</li>
-      </ul>
-
-      <h2>5. Contenus utilisateur et feedback</h2>
-      <p>Si tu nous envoies du contenu, du feedback ou des suggestions, tu nous accordes une licence non exclusive, mondiale et gratuite pour exploiter ces elements afin d'exploiter, maintenir, ameliorer et developper l'App, dans la mesure permise par la loi.</p>
-      <ul>
-        <li>Tu garantis que tes envois sont licites et ne violent pas les droits de tiers.</li>
-        <li>Nous pouvons supprimer les contenus illicites ou abusifs.</li>
-      </ul>
-
-      <h2>6. Utilisations interdites</h2>
-      <ul>
-        <li>Utilisation de l'App de maniere illicite ou contraire au droit applicable.</li>
-        <li>Contournement des mesures de securite ou des controles d'acces.</li>
-        <li>Scraping automatise, extraction massive de donnees, ou tentative de perturbation du service.</li>
-        <li>Diffusion de logiciels malveillants, spam ou contenus frauduleux.</li>
-        <li>Atteinte aux droits de tiers (dont droits de propriete intellectuelle et droits de la personnalite).</li>
-      </ul>
-
-      <h2>7. Achats integres, abonnements et facturation</h2>
-      <p>Les produits numeriques et abonnements sont fournis via le systeme d'achats integres d'Apple.</p>
-      <h3>7.1 General</h3>
-      <ul>
-        <li>Les paiements sont factures sur ton compte Apple ID.</li>
-        <li>Les Apple Media Services Terms et l'EULA standard Apple s'appliquent aussi :<br>
-          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>
-        </li>
-      </ul>
-      <h3>7.2 Abonnement a renouvellement automatique (Plus)</h3>
-      <ul>
-        <li>L'abonnement Plus est renouvele automatiquement sauf annulation au moins 24 heures avant la fin de la periode en cours.</li>
-        <li>Le renouvellement est facture dans les 24 heures precedant la fin de la periode en cours.</li>
-        <li>Gestion et annulation dans les reglages de ton compte Apple :<br>
-          <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener noreferrer">https://apps.apple.com/account/subscriptions</a>
-        </li>
-        <li>Une fonction "Restaurer les achats" est disponible dans l'App.</li>
-      </ul>
-      <h3>7.3 Prix, essais, remboursements</h3>
-      <ul>
-        <li>Les prix et devises affiches dans ta region au moment de l'achat font foi.</li>
-        <li>Les periodes d'essai et offres promotionnelles dependent de l'offre App Store active au moment de l'achat.</li>
-        <li>Les remboursements sont traites via Apple lorsque cela est prevu contractuellement ou legalement.</li>
-      </ul>
-
-      <h2>8. Disponibilite, modifications, maintenance</h2>
-      <ul>
-        <li>Nous faisons des efforts raisonnables pour assurer la disponibilite, sans garantir un acces ininterrompu.</li>
-        <li>Maintenance, mises a jour et limitations de securite peuvent intervenir a tout moment.</li>
-        <li>Nous pouvons modifier, ajouter ou supprimer des fonctions lorsque cela est raisonnablement necessaire pour l'exploitation, la securite ou l'evolution du produit.</li>
-      </ul>
-
-      <h2>9. Garantie et responsabilite</h2>
-      <p>Le droit applicable s'applique, avec les precisions suivantes :</p>
-      <ul>
-        <li>Pour les services gratuits, la responsabilite est limitee au dol et a la faute lourde, dans la mesure autorisee par la loi.</li>
-        <li>Pour les services payants, la responsabilite est illimitee en cas de dol, faute lourde, atteinte a la vie/corps/sante et responsabilite legale obligatoire du fait des produits.</li>
-        <li>En cas de negligence legere, la responsabilite est limitee a la violation d'obligations essentielles et aux dommages previsibles typiques.</li>
-        <li>Pour le reste, la responsabilite est exclue dans la mesure autorisee par la loi.</li>
-      </ul>
-
-      <h2>10. Services tiers</h2>
-      <p>L'App utilise des services tiers (par ex. Apple, Firebase/Google, Google Sign-In, AdMob). Des conditions supplementaires de ces tiers peuvent s'appliquer.</p>
-      <ul>
-        <li>Apple n'a aucune obligation de maintenance ou de support pour l'App.</li>
-        <li>Apple n'est pas responsable des reclamations produit liees a l'App, dans la mesure autorisee par la loi.</li>
-      </ul>
-
-      <h2>11. Protection des donnees</h2>
-      <p>Les informations relatives au traitement des donnees personnelles figurent dans notre politique de confidentialite :</p>
-      <p><a href="./privacy.html">Politique de confidentialite / Privacy Policy</a></p>
-
-      <h2>12. Suspension et resiliation</h2>
-      <ul>
-        <li>Tu peux arreter d'utiliser l'App a tout moment (desinstallation ou suppression du compte).</li>
-        <li>Nous pouvons suspendre ou resilier l'acces en cas de violations graves ou repetees de ces conditions.</li>
-        <li>La resiliation de ces conditions n'annule pas automatiquement un abonnement Apple ; l'annulation doit etre faite dans les reglages du compte Apple.</li>
-      </ul>
-
-      <h2>13. Modifications des conditions</h2>
-      <p>Nous pouvons mettre a jour ces conditions pour l'avenir, notamment en cas d'evolution legale, d'exigences de securite, de developpements techniques ou de changements fonctionnels.</p>
-      <p>La version en vigueur est disponible dans l'App et sur cette page.</p>
-
-      <h2>14. Droit applicable et juridiction</h2>
-      <ul>
-        <li>Le droit allemand s'applique, a l'exclusion de la Convention de Vienne (CISG).</li>
-        <li>Si tu es consommateur, les regles imperatives de protection des consommateurs de ton pays de residence restent applicables.</li>
-        <li>Si la loi le permet et que l'utilisateur est commercant, la juridiction exclusive est celle du siege de l'editeur.</li>
-      </ul>
-
-      <h2>15. Clause de divisibilite</h2>
-      <p>Si une disposition de ces conditions est invalide ou inapplicable, les autres dispositions restent en vigueur.</p>
-
-      <h2>16. Apple en tant que tiers beneficiaire</h2>
-      <p>Tu reconnais qu'Apple et les filiales d'Apple sont des tiers beneficiaires de ces conditions et qu'Apple peut les faire valoir a ton encontre.</p>
-
-      <h2>17. Contact</h2>
-      <p>Questions sur ces conditions : <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
-    </section>
-
-    <p class="footer">EQEase - Public legal page for Terms of Use / subscription compliance.</p>
-  </main>
-
-  <script>
-    (function () {
-      const buttons = Array.from(document.querySelectorAll('.switcher button'));
-      const sections = Array.from(document.querySelectorAll('.lang'));
-
-      function setLanguage(lang) {
-        sections.forEach((section) => {
-          section.classList.toggle('active', section.dataset.lang === lang);
-        });
-        buttons.forEach((button) => {
-          button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
-        });
-        document.documentElement.lang = lang;
-        const url = new URL(window.location.href);
-        url.searchParams.set('lang', lang);
-        window.history.replaceState({}, '', url.toString());
-      }
-
-      buttons.forEach((button) => {
-        button.addEventListener('click', () => setLanguage(button.dataset.lang));
-      });
-
-      const fromQuery = new URLSearchParams(window.location.search).get('lang');
-      const browserLang = (navigator.language || 'de').slice(0, 2).toLowerCase();
-      const initial = ['de', 'en', 'fr'].includes(fromQuery) ? fromQuery : (['de', 'en', 'fr'].includes(browserLang) ? browserLang : 'de');
-      setLanguage(initial);
-    })();
-  </script>
+<body id="top">
+<header>
+  <a class="brand" href="https://daublo.github.io/" aria-label="EQEase">EQ<span>Ease</span></a>
+  <nav class="languages" aria-label="Sprache · Language · Langue"><a href="terms.html?lang=de#de" lang="de" hreflang="de" data-language="de">Deutsch</a>
+<a href="terms.html?lang=en#en" lang="en" hreflang="en" data-language="en">English</a>
+<a href="terms.html?lang=fr#fr" lang="fr" hreflang="fr" data-language="fr">Français</a></nav>
+</header>
+<main>
+<article id="de" lang="de" data-document="terms">
+<nav class="crumbs"><a href="https://daublo.github.io/index.html">Zur Startseite</a><a href="privacy.html?lang=de">Datenschutz</a><a href="impressum.html?lang=de">Impressum</a></nav>
+<h1>Nutzungsbedingungen für EQEase</h1>
+<p class="date"><time datetime="2026-12-27">Stand 27. Dezember 2026</time></p>
+<details><summary>Inhalt</summary><nav><a href="#de-1">1. Anbieter und Vertrag</a>
+<a href="#de-2">2. Lernangebot</a>
+<a href="#de-3">3. Konto und Lernprofil</a>
+<a href="#de-4">4. Nutzung und Rückmeldungen</a>
+<a href="#de-5">5. Kostenlose Energie und Werbung</a>
+<a href="#de-6">6. In-App-Käufe</a>
+<a href="#de-7">7. Widerruf, Erstattung und Mängel</a>
+<a href="#de-8">8. Kontolöschung und Vertragsende</a>
+<a href="#de-9">9. Aktualisierungen und Änderungen</a>
+<a href="#de-10">10. Haftung, Recht und Kontakt</a></nav></details>
+<h2 id="de-1">1. Anbieter und Vertrag</h2>
+<p>Louis Daub<br>
+Münsterstraße 12<br>
+88662 Überlingen<br>
+Deutschland<br>
+<a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
+<p>Diese Bedingungen regeln die Nutzung des EQEase-Lerndienstes. Du kannst sie vor der Registrierung lesen und speichern. Bei der Registrierung mit ausdrücklicher Zustimmung kommt der Nutzungsvertrag mit Freischaltung des Kontos zustande. Das Herunterladen allein gilt nicht als Zustimmung. Für bestehende Verträge bleibt die jeweils vereinbarte Fassung maßgeblich, bis wirksam etwas anderes vereinbart wird.</p>
+<p>Für den Download und die Lizenz der App gelten die im App Store einbezogenen Bedingungen, insbesondere die <a href="https://www.apple.com/legal/internet-services/itunes/de/terms.html">Apple-Mediendienste</a> und, soweit anwendbar, die <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple-Standardlizenz</a>. Diese Bedingungen ergänzen die Lizenz für den Lerndienst. Für Fragen zum Dienst ist Louis Daub zuständig.</p>
+<h2 id="de-2">2. Lernangebot</h2>
+<p>EQEase ist ein unabhängiges Übungsangebot für die europäische Eignungsprüfung. Es umfasst Lernpfade, kurze Level, Wiederholungen und je nach Version weitere Übungen. Die beim Download beschriebene Version bestimmt den Funktionsumfang. Als Vorschau gekennzeichnete Funktionen sind kein Bestandteil der aktuell angebotenen Leistung.</p>
+<p>Fragen, Erläuterungen und Auswertungen können automatisiert erstellt sein und Fehler enthalten. Prüfe wichtige Aussagen anhand der jeweils maßgeblichen Originalquellen. Die Übungen sind keine individuelle Rechtsberatung, keine amtliche Prüfung und keine Garantie für das Bestehen.</p>
+<h2 id="de-3">3. Konto und Lernprofil</h2>
+<p>Zum Lernen benötigst du ein kostenloses Konto. Es ordnet dir Fortschritt, Freundesfunktionen und Käufe zu. Die Anmeldung erfolgt über Apple, Google oder E-Mail und Passwort. Für Anmeldung, Abgleich, soziale Funktionen, Werbung und Käufe wird eine Internetverbindung benötigt. Ein Teil der Übungsdaten und Entwürfe bleibt auf dem Gerät.</p>
+<p>Wähle ein Pseudonym, das keine Rechte Dritter verletzt. Andere angemeldete Personen können deinen Namen und deinen Freundescode sehen. Halte den Zugang zu deinem Konto geschützt. Hinweise zu personenbezogenen Daten stehen in der <a href="https://daublo.github.io/eqease_privacy/privacy.html?lang=de">Datenschutzerklärung</a>. Über optionale Einwilligungen entscheidest du getrennt.</p>
+<h2 id="de-4">4. Nutzung und Rückmeldungen</h2>
+<p>Du darfst die Lerninhalte für deine eigene Vorbereitung verwenden. Rechte an amtlichen Quellen und gesetzliche Nutzungsbefugnisse bleiben unberührt. Vervielfältige oder verbreite geschützte Fragen und Illustrationen nur, soweit dies erlaubt ist.</p>
+<p>Unterlasse Belästigungen, rechtswidrige Inhalte, die Manipulation von Punkten, Käufen oder Ranglisten sowie Eingriffe in fremde Konten und den Betrieb des Dienstes. Wir dürfen bei konkretem Missbrauch angemessene Schutzmaßnahmen treffen. Bei behebbaren Verstößen geben wir dir grundsätzlich Gelegenheit zur Abhilfe. Gesetzliche Kündigungsrechte bleiben bestehen.</p>
+<p>Wenn du Feedback gibst, dürfen wir es im erforderlichen Umfang zur Bearbeitung und Verbesserung der App verwenden. Übermittle keine vertraulichen Informationen oder personenbezogenen Daten Dritter ohne Berechtigung.</p>
+<h2 id="de-5">5. Kostenlose Energie und Werbung</h2>
+<p>Die Basisnutzung ist kostenlos. Lernaktivitäten können Energie verbrauchen. Gratisenergie lädt sich bis zur regulären Grenze von 20 auf. Wenn ein freiwilliges Werbevideo angeboten wird, siehst du vor dem Start, wie viele Ladungen du dafür bekommen kannst. Bei 19 von 20 gibt es höchstens eine weitere Ladung. Verfügbarkeit und Gutschrift hängen von der angebotenen und vollständig erfüllten Werbeaktion ab. Du musst weder Werbung ansehen noch Tracking erlauben, um die kostenlose Basis zu nutzen.</p>
+<h2 id="de-6">6. In-App-Käufe</h2>
+<p>Preise, Währung und verfügbare Produkte siehst du vor der Bestätigung bei Apple. Die Abrechnung erfolgt über deinen Apple Account. Wer die jeweilige Transaktion mit dir abschließt, ergibt sich aus der Kaufanzeige und deinem Beleg. Die Website dient der Information. Auf ihr schließt du kein Abo ab.</p>
+<p><strong>Energiepakete</strong> sind einzelne Verbrauchskäufe. Die angezeigte Menge einschließlich eines ausgewiesenen Bonus wird deinem EQEase-Konto nach Kaufprüfung gutgeschrieben. Damit kann dein Guthaben über 20 steigen. Gekaufte Ladungen haben kein zeitliches Verfallsdatum. Beim Lernen eingesetzte Ladungen werden verbraucht. Über die Apple-Funktion zum Wiederherstellen lässt sich ein Verbrauchskauf nicht erneut gutschreiben.</p>
+<p><strong>EQEase Plus</strong> bietet während der aktiven Laufzeit unbegrenzte Energie. Das Monatsabo verlängert sich automatisch um jeweils einen Monat zum bei Apple ausgewiesenen Preis, bis du es kündigst. Apple kann die Verlängerung bereits innerhalb der letzten 24 Stunden der Laufzeit abrechnen. Um die nächste Verlängerung zu vermeiden, kündige rechtzeitig vor diesem Zeitraum. Es gelten die bei Apple angezeigten Fristen und deine zwingenden gesetzlichen Rechte.</p>
+<p><a href="https://support.apple.com/de-de/118428">Plus bei Apple verwalten oder kündigen</a>. Nach regulärer Kündigung kannst du Plus grundsätzlich bis zum Ende des bezahlten Zeitraums nutzen. Mit demselben Apple Account und demselben EQEase-Konto kannst du ein aktives Abo in den Einstellungen oder im Shop über „Käufe wiederherstellen“ erneut abrufen. Bei einer fehlenden Gutschrift kontaktiere den Support, bevor du den Kauf wiederholst.</p>
+<h2 id="de-7">7. Widerruf, Erstattung und Mängel</h2>
+<p>Gesetzliche Widerrufs-, Erstattungs- und Mängelrechte gelten unverändert. Bei einem Fernabsatzvertrag mit Widerrufsrecht beträgt die Frist für Verbraucher in der EU grundsätzlich 14 Tage ab Vertragsschluss, frühestens ab ordnungsgemäßer Belehrung. Ein vorzeitiges Erlöschen setzt die jeweils anwendbaren gesetzlichen Voraussetzungen voraus. Die Zustimmung zu diesen Bedingungen allein bewirkt keinen Verzicht.</p>
+<p>Bei einem Kauf über Apple beachte die Widerrufsinformationen auf dem Kaufbeleg und nutze zum Beispiel <a href="https://reportaproblem.apple.com/">ein Problem melden</a>. Eine Kündigung beendet die Verlängerung. Ein Widerruf betrifft den Vertragsschluss selbst.</p>
+<p>Wenn Louis Daub dein Vertragspartner ist, kannst du den Widerruf eindeutig per Post oder <a href="mailto:daubsystems@gmail.com">E-Mail</a> an die oben genannte Adresse erklären. Die rechtzeitige Absendung genügt. Du kannst dafür folgende Vorlage verwenden.</p>
+<p>„Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über [Leistung], bestellt am [Datum]. Name, Anschrift, Datum, bei Papierform Unterschrift.“</p>
+<p>Im Fall eines wirksamen Widerrufs erstatten wir die von uns geschuldeten Zahlungen unverzüglich, spätestens innerhalb von 14 Tagen nach Eingang, grundsätzlich über dasselbe Zahlungsmittel ohne zusätzliche Kosten. Gesetzliche Regeln über Wertersatz bei ausdrücklich vorzeitig begonnenen Dienstleistungen bleiben unberührt.</p>
+<h2 id="de-8">8. Kontolöschung und Vertragsende</h2>
+<p>Du kannst dein Konto jederzeit in den Einstellungen löschen. Damit endet die Nutzung dieses Kontos. Lernstand, Profil, Freundesdaten und der Zugriff auf verbleibende Energie gehen dabei verloren. Käufe sind technisch dem ursprünglichen Konto zugeordnet. Ein neues Konto erhält eine neue Kennung und übernimmt weder dein Restguthaben noch dein Abo automatisch. Bei offenen Käufen oder Guthaben kannst du dich vor der Löschung an den Support wenden. Gesetzliche Ansprüche bleiben erhalten.</p>
+<p><strong>Weder das Löschen der App noch das Löschen des Kontos kündigt ein Apple-Abo.</strong> <a href="https://support.apple.com/de-de/118428">Kündige ein laufendes Abo separat bei Apple</a>, um weitere Abbuchungen zu vermeiden. Die sofortige Kontolöschung ist auch bei aktivem Abo möglich.</p>
+<h2 id="de-9">9. Aktualisierungen und Änderungen</h2>
+<p>Wir stellen gesetzlich erforderliche Aktualisierungen bereit. Darüber hinaus können wir einen dauerhaft bereitgestellten Dienst aus triftigem Grund ändern, etwa wegen einer Änderung der Prüfungsordnung, einer Sicherheitsanforderung oder der Ablösung einer technisch notwendigen Schnittstelle. Dafür entstehen dir keine zusätzlichen Kosten. Wir informieren dich klar über die Änderung.</p>
+<p>Wenn die Änderung den Zugriff oder die Nutzung beeinträchtigt, informieren wir dich rechtzeitig vorab auf einem dauerhaften Datenträger über Inhalt, Zeitpunkt und deine Rechte. Bei mehr als geringfügiger Beeinträchtigung kannst du im gesetzlichen Umfang binnen 30 Tagen kostenlos beenden. Die Frist beginnt mit Zugang der Information, bei späterer Änderung mit deren Vornahme. Dies gilt nicht, soweit die unveränderte vertragsgemäße Leistung ohne Mehrkosten nutzbar bleibt. Weitergehende gesetzliche Rechte bleiben erhalten.</p>
+<p>Eine neue Fassung dieser Bedingungen wird für bestehende Verträge nur aufgrund wirksamer Vereinbarung oder gesetzlicher Grundlage verbindlich. Die bloße Veröffentlichung oder dein Schweigen genügt dafür nicht.</p>
+<h2 id="de-10">10. Haftung, Recht und Kontakt</h2>
+<p>Für kostenlose und kostenpflichtige Leistungen gelten die gesetzlichen Haftungs- und Gewährleistungsregeln. Das gilt insbesondere bei Vorsatz, grober Fahrlässigkeit, Verletzung von Leben, Körper oder Gesundheit und gesetzlicher Produkthaftung.</p>
+<p>Es gilt deutsches Recht. Zwingender Verbraucherschutz deines gewöhnlichen Aufenthaltsstaats und gesetzliche Gerichtsstände bleiben unberührt. Bei Beschwerden erreichst du uns über <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>. Weitere Kontaktdaten stehen im <a href="https://daublo.github.io/eqease_privacy/impressum.html?lang=de">Impressum</a>.</p>
+<footer><a href="#top">Nach oben ↑</a><a href="https://daublo.github.io/index.html">Zur Startseite</a><a href="privacy.html?lang=de">Datenschutz</a><a href="impressum.html?lang=de">Impressum</a></footer>
+</article>
+<article id="en" lang="en" data-document="terms">
+<nav class="crumbs"><a href="https://daublo.github.io/en.html">Back to EQEase</a><a href="privacy.html?lang=en">Privacy</a><a href="impressum.html?lang=en">Legal notice</a></nav>
+<h1>EQEase terms of use</h1>
+<p class="date"><time datetime="2026-12-27">Updated 27 December 2026</time></p>
+<details><summary>Contents</summary><nav><a href="#en-1">1. Provider and agreement</a>
+<a href="#en-2">2. Learning service</a>
+<a href="#en-3">3. Account and profile</a>
+<a href="#en-4">4. Use and feedback</a>
+<a href="#en-5">5. Free energy and ads</a>
+<a href="#en-6">6. In-app purchases</a>
+<a href="#en-7">7. Withdrawal, refunds and defects</a>
+<a href="#en-8">8. Account deletion and termination</a>
+<a href="#en-9">9. Updates and changes</a>
+<a href="#en-10">10. Liability, governing law and contact</a></nav></details>
+<h2 id="en-1">1. Provider and agreement</h2>
+<p>Louis Daub<br>
+Münsterstraße 12<br>
+88662 Überlingen<br>
+Germany<br>
+<a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
+<p>These terms cover the EQEase learning service. You can read and save them before registration. When you register and expressly accept the terms, the agreement takes effect when your account is activated. Downloading the app alone does not constitute acceptance. Existing agreements continue under the terms originally agreed until a change validly takes effect.</p>
+<p>The terms incorporated through the App Store govern the download and licence, including the <a href="https://www.apple.com/legal/internet-services/itunes/">Apple Media Services terms</a> and, where applicable, the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard licence</a>. These terms supplement the licence for the learning service. Contact Louis Daub for support with that service.</p>
+<h2 id="en-2">2. Learning service</h2>
+<p>EQEase is an independent study aid for the European qualifying examination. It offers learning paths, short levels, review sessions and other exercises depending on the version. The version described when you download the app determines the available features. Features marked as previews are outside the current offering.</p>
+<p>Questions, explanations and results may be generated automatically and may contain errors. Check important points against the applicable primary sources. The exercises do not constitute individual legal advice or an official examination. Passing the examination is not guaranteed.</p>
+<h2 id="en-3">3. Account and profile</h2>
+<p>You need a free account to study. It links your progress, social features and purchases to you. Sign in with Apple, Google or email and password. Sign-in, synchronisation, social features, ads and purchases require an internet connection. Some exercise data and drafts stay on the device.</p>
+<p>Choose a nickname that respects the rights of others. Signed-in users can see your username and friend code. Keep access to your account secure. The <a href="https://daublo.github.io/eqease_privacy/privacy.html?lang=en">privacy policy</a> explains how personal data is used. Choices about optional consent are separate.</p>
+<h2 id="en-4">4. Use and feedback</h2>
+<p>You may use the study materials for your own preparation. Rights in official materials and uses permitted by law remain unaffected. Only copy or distribute protected questions and illustrations where permitted.</p>
+<p>Do not harass others, share unlawful content, manipulate points, purchases or rankings, access other accounts without permission or disrupt the service. We may take proportionate measures in response to specific misuse. Where a breach can be remedied, we generally give you an opportunity to do so. Statutory termination rights remain unaffected.</p>
+<p>We may use your feedback as needed to address the issue and improve the app. Do not send confidential information or personal data about others without permission.</p>
+<h2 id="en-5">5. Free energy and ads</h2>
+<p>Basic use is free. Learning activities may consume energy. Free energy recharges up to the regular limit of 20. When an optional video ad is available, the app shows the potential reward before you start. With 19 out of 20 charges you can gain at most one more. Availability and credit depend on the offer and completion of its requirements. You can use the basic service without watching ads or allowing tracking.</p>
+<h2 id="en-6">6. In-app purchases</h2>
+<p>Apple shows available products, prices and currency before confirmation and charges your Apple Account. The purchase screen and receipt identify the seller of your transaction. The website provides information. Subscriptions are not sold on the website.</p>
+<p><strong>Energy packs</strong> are one-off consumable purchases. The displayed amount, including any stated bonus, is credited to your EQEase account after verification. Purchases can increase your balance above 20. Purchased energy has no expiry date. Charges are consumed as you study. Apple’s purchase restoration function does not re-credit consumables.</p>
+<p><strong>EQEase Plus</strong> provides unlimited energy while active. Your monthly subscription automatically renews for one month at a time at the price Apple displays until cancelled. Apple may charge for renewal during the last 24 hours of a billing period. To avoid a further renewal, cancel before that period. Apple’s displayed deadlines and your mandatory statutory rights apply.</p>
+<p><a href="https://support.apple.com/en-gb/118428">Manage or cancel Plus with Apple</a>. You can generally keep using Plus until the end of the paid period after ordinary cancellation. To restore an active subscription, sign in with the same Apple Account and EQEase account and select Restore Purchases in settings or the shop. Contact support before repeating a missing purchase.</p>
+<h2 id="en-7">7. Withdrawal, refunds and defects</h2>
+<p>Your statutory rights to withdraw, obtain a refund and seek remedies for defects remain unaffected. Where an EU consumer has a right of withdrawal for a distance contract, the period is generally 14 days from conclusion of the contract and begins no earlier than proper notice of the right. Early expiry requires the applicable statutory conditions to be met. Accepting these terms alone does not waive your rights.</p>
+<p>For a purchase through Apple, see the withdrawal instructions on your receipt and, for example, use <a href="https://reportaproblem.apple.com/">Report a Problem</a>. Cancelling stops renewal. Withdrawal concerns the original agreement.</p>
+<p>If your contracting party is Louis Daub, you can give clear notice of withdrawal by post or <a href="mailto:daubsystems@gmail.com">email</a> to the address above. Sending the notice before the deadline is sufficient. You may use the following template.</p>
+<p>“I hereby withdraw from my contract for [service] ordered on [date]. Name, address, date and signature if sent on paper.”</p>
+<p>If you withdraw validly, we will issue any refund we owe without undue delay, no later than 14 days after receiving notice, generally using the same payment method and at no extra cost. Statutory compensation rules for services expressly requested to begin early remain applicable.</p>
+<h2 id="en-8">8. Account deletion and termination</h2>
+<p>You can delete your account in settings at any time. This ends use of that account. You lose your progress, profile, friends data and access to remaining energy. Purchases are linked to your original account. A new account has a new identifier and will not automatically receive any remaining energy or subscription. Contact support before deletion if you have outstanding purchases or unused energy. Your statutory claims remain unaffected.</p>
+<p><strong>Deleting the app or your account does not cancel an Apple subscription.</strong> <a href="https://support.apple.com/en-gb/118428">Cancel it separately with Apple</a> to avoid further charges. You can still delete your account immediately while a subscription is active.</p>
+<h2 id="en-9">9. Updates and changes</h2>
+<p>We provide updates required by law. We may also change an ongoing service for a valid reason, such as a change in examination rules, a security requirement or replacement of an essential technical interface. Changes impose no additional cost on you. We will explain them clearly.</p>
+<p>If a change affects access or use adversely, we will notify you a reasonable time in advance on a durable medium, explaining its nature, timing and your rights. For a more than minor impact you may terminate free of charge within 30 days where provided by law. The period starts upon receipt of notice or on the date of the change, whichever is later. This does not apply where you can continue to use a conforming, unchanged service at no extra cost. Other statutory rights remain unaffected.</p>
+<p>A new version of these terms applies to existing agreements only by valid agreement or under applicable law. Publication or silence alone does not constitute acceptance.</p>
+<h2 id="en-10">10. Liability, governing law and contact</h2>
+<p>Statutory liability and warranty rights apply to both free and paid services. This includes intent, gross negligence, death, injury to body or health and statutory product liability.</p>
+<p>German law applies, without prejudice to mandatory consumer protection in your country of habitual residence or to statutory jurisdiction. For complaints contact <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>. See the <a href="https://daublo.github.io/eqease_privacy/impressum.html?lang=en">legal notice</a> for other contact details.</p>
+<footer><a href="#top">Back to top ↑</a><a href="https://daublo.github.io/en.html">Back to EQEase</a><a href="privacy.html?lang=en">Privacy</a><a href="impressum.html?lang=en">Legal notice</a></footer>
+</article>
+<article id="fr" lang="fr" data-document="terms">
+<nav class="crumbs"><a href="https://daublo.github.io/fr.html">Retour à l’accueil</a><a href="privacy.html?lang=fr">Confidentialité</a><a href="impressum.html?lang=fr">Mentions légales</a></nav>
+<h1>Conditions d’utilisation d’EQEase</h1>
+<p class="date"><time datetime="2026-12-27">Mise à jour du 27 décembre 2026</time></p>
+<details><summary>Sommaire</summary><nav><a href="#fr-1">1. Prestataire et contrat</a>
+<a href="#fr-2">2. Service d’apprentissage</a>
+<a href="#fr-3">3. Compte et profil</a>
+<a href="#fr-4">4. Utilisation et commentaires</a>
+<a href="#fr-5">5. Énergie gratuite et publicité</a>
+<a href="#fr-6">6. Achats intégrés</a>
+<a href="#fr-7">7. Rétractation, remboursement et défauts</a>
+<a href="#fr-8">8. Suppression du compte et fin du contrat</a>
+<a href="#fr-9">9. Mises à jour et modifications</a>
+<a href="#fr-10">10. Responsabilité, droit applicable et contact</a></nav></details>
+<h2 id="fr-1">1. Prestataire et contrat</h2>
+<p>Louis Daub<br>
+Münsterstraße 12<br>
+88662 Überlingen<br>
+Allemagne<br>
+<a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
+<p>Ces conditions régissent le service d’apprentissage EQEase. Vous pouvez les lire et les enregistrer avant l’inscription. Si vous les acceptez expressément lors de l’inscription, le contrat prend effet à l’activation du compte. Le seul téléchargement ne vaut pas acceptation. Les contrats existants restent régis par la version convenue jusqu’à sa modification valable.</p>
+<p>Le téléchargement et la licence de l’app sont soumis aux conditions intégrées via l’App Store, notamment aux <a href="https://www.apple.com/legal/internet-services/itunes/fr/terms.html">conditions des services multimédias Apple</a> et, le cas échéant, à la <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">licence standard Apple</a>. Les présentes conditions complètent la licence pour le service d’apprentissage. Louis Daub assure l’assistance pour ce service.</p>
+<h2 id="fr-2">2. Service d’apprentissage</h2>
+<p>EQEase est un outil indépendant de préparation à l’examen européen de qualification. Il propose des parcours, des niveaux courts, des révisions et, selon la version, d’autres exercices. Les fonctions disponibles sont celles de la version décrite lors du téléchargement. Les fonctions présentées en avant-première ne font pas partie de l’offre actuelle.</p>
+<p>Les questions, explications et évaluations peuvent être générées automatiquement et contenir des erreurs. Vérifiez les points importants dans les sources officielles applicables. Les exercices ne constituent ni un conseil juridique personnalisé ni un examen officiel. La réussite à l’examen n’est pas garantie.</p>
+<h2 id="fr-3">3. Compte et profil</h2>
+<p>Un compte gratuit est nécessaire pour étudier. Il vous permet de retrouver votre progression, vos fonctions sociales et vos achats. La connexion se fait avec Apple, Google ou une adresse électronique et un mot de passe. La connexion au compte, la synchronisation, les fonctions sociales, les annonces et les achats nécessitent Internet. Certains exercices et brouillons restent sur l’appareil.</p>
+<p>Choisissez un pseudonyme respectueux des droits d’autrui. Les autres personnes connectées peuvent voir votre nom d’utilisateur et votre code ami. Protégez l’accès à votre compte. La <a href="https://daublo.github.io/eqease_privacy/privacy.html?lang=fr">politique de confidentialité</a> explique le traitement des données. Les consentements facultatifs sont distincts.</p>
+<h2 id="fr-4">4. Utilisation et commentaires</h2>
+<p>Vous pouvez utiliser les contenus pour votre préparation personnelle. Les droits sur les sources officielles et les utilisations permises par la loi sont préservés. Ne reproduisez ou ne diffusez les questions et illustrations protégées que si vous y êtes autorisé.</p>
+<p>Le harcèlement, les contenus illicites, la manipulation des points, des achats ou des classements et les atteintes aux comptes d’autrui ou au fonctionnement du service sont interdits. Nous pouvons prendre des mesures proportionnées en cas d’abus avéré. Si le manquement peut être corrigé, vous aurez en principe la possibilité d’y remédier. Les droits légaux de résiliation restent applicables.</p>
+<p>Nous pouvons utiliser vos commentaires dans la mesure nécessaire à leur traitement et à l’amélioration de l’app. N’envoyez aucune information confidentielle ou donnée de tiers sans autorisation.</p>
+<h2 id="fr-5">5. Énergie gratuite et publicité</h2>
+<p>L’utilisation de base est gratuite. Les activités peuvent consommer de l’énergie. La recharge gratuite est limitée à 20 unités. Lorsqu’une vidéo publicitaire facultative est proposée, la récompense possible est indiquée avant le lancement. Avec 19 unités sur 20, vous pouvez en recevoir une de plus au maximum. La disponibilité et le crédit dépendent de l’offre et du respect de ses conditions. Vous pouvez utiliser le service de base sans regarder de publicité ni accepter le suivi.</p>
+<h2 id="fr-6">6. Achats intégrés</h2>
+<p>Apple affiche les produits disponibles, le prix et la devise avant confirmation et débite votre compte Apple. Le vendeur de chaque transaction figure sur l’écran d’achat et le reçu. Le site est informatif. Vous n’y souscrivez aucun abonnement.</p>
+<p>Les <strong>packs d’énergie</strong> sont des achats ponctuels de consommables. Le montant indiqué, bonus affiché compris, est crédité sur votre compte EQEase après vérification. Il peut porter le solde au-delà de 20. L’énergie achetée n’a pas de date d’expiration. Les unités utilisées sont consommées. La restauration des achats Apple ne crédite pas de nouveau les consommables.</p>
+<p><strong>EQEase Plus</strong> offre une énergie illimitée pendant l’abonnement. L’abonnement mensuel se renouvelle automatiquement pour un mois au prix affiché par Apple jusqu’à résiliation. Apple peut facturer le renouvellement dans les dernières 24 heures de la période. Pour éviter le prochain renouvellement, résiliez avant cette période. Les délais affichés par Apple et vos droits légaux impératifs s’appliquent.</p>
+<p><a href="https://support.apple.com/fr-fr/118428">Gérer ou résilier Plus auprès d’Apple</a>. Après une résiliation ordinaire, Plus reste en principe accessible jusqu’à la fin de la période payée. Pour restaurer un abonnement actif, utilisez les mêmes comptes Apple et EQEase et choisissez la restauration des achats dans les réglages ou la boutique. En cas d’achat manquant, contactez l’assistance avant de le renouveler.</p>
+<h2 id="fr-7">7. Rétractation, remboursement et défauts</h2>
+<p>Vos droits légaux de rétractation, de remboursement et de garantie restent intacts. Pour les contrats à distance ouvrant un droit de rétractation aux consommateurs de l’Union européenne, le délai est en principe de 14 jours à compter de la conclusion du contrat, au plus tôt après information régulière. Toute extinction anticipée suppose que les conditions légales applicables soient réunies. La seule acceptation de ces conditions ne vaut pas renonciation.</p>
+<p>Pour un achat via Apple, reportez-vous aux informations figurant sur votre reçu et utilisez par exemple <a href="https://reportaproblem.apple.com/">Signaler un problème</a>. La résiliation arrête le renouvellement. La rétractation concerne la conclusion du contrat.</p>
+<p>Lorsque votre cocontractant est Louis Daub, vous pouvez lui adresser une déclaration claire de rétractation par courrier ou par <a href="mailto:daubsystems@gmail.com">courriel</a> à l’adresse ci-dessus. Il suffit de l’envoyer avant l’expiration du délai. Vous pouvez utiliser le modèle suivant.</p>
+<p>« Je vous notifie ma rétractation du contrat portant sur [service] commandé le [date]. Nom, adresse, date et signature en cas d’envoi sur papier. »</p>
+<p>En cas de rétractation valable, nous remboursons les sommes dues sans retard injustifié, au plus tard dans les 14 jours suivant la réception, en principe par le même moyen de paiement et sans frais supplémentaires. Les règles légales de compensation pour les services commencés à votre demande expresse avant la fin du délai restent applicables.</p>
+<h2 id="fr-8">8. Suppression du compte et fin du contrat</h2>
+<p>Vous pouvez supprimer votre compte à tout moment dans les réglages. Son utilisation prend alors fin. Vous perdez votre progression, votre profil, vos données d’amitié et l’accès à l’énergie restante. Les achats sont liés au compte d’origine. Un nouveau compte reçoit un autre identifiant et ne récupère pas automatiquement l’énergie ou l’abonnement. En cas d’achat en attente ou d’énergie restante, vous pouvez contacter l’assistance avant la suppression. Vos droits légaux restent intacts.</p>
+<p><strong>La suppression de l’app ou du compte ne résilie pas un abonnement Apple.</strong> <a href="https://support.apple.com/fr-fr/118428">Résiliez-le séparément auprès d’Apple</a> pour éviter toute nouvelle facturation. La suppression immédiate du compte reste possible avec un abonnement actif.</p>
+<h2 id="fr-9">9. Mises à jour et modifications</h2>
+<p>Nous fournissons les mises à jour requises par la loi. Nous pouvons aussi modifier un service continu pour un motif valable, par exemple une modification du règlement d’examen, une exigence de sécurité ou le remplacement d’une interface technique indispensable. Ces modifications sont sans frais supplémentaires. Nous vous en informons clairement.</p>
+<p>Si l’accès ou l’utilisation est affecté, nous vous informons dans un délai raisonnable à l’avance sur un support durable de la nature, de la date et de vos droits. Si l’incidence dépasse un niveau mineur, vous pouvez résilier sans frais dans les 30 jours dans les conditions légales. Le délai court à compter de la réception de l’information ou de la modification si elle intervient plus tard. Cette règle ne s’applique pas si vous pouvez conserver le service conforme et inchangé sans frais supplémentaires. Les autres droits légaux sont préservés.</p>
+<p>Une nouvelle version des conditions ne s’applique aux contrats existants que par accord valable ou sur une base légale. La seule publication ou votre silence ne vaut pas acceptation.</p>
+<h2 id="fr-10">10. Responsabilité, droit applicable et contact</h2>
+<p>Les règles légales de responsabilité et de garantie s’appliquent aux services gratuits et payants, notamment en cas de faute intentionnelle, de négligence grave, d’atteinte à la vie, à l’intégrité physique ou à la santé et de responsabilité du fait des produits.</p>
+<p>Le droit allemand s’applique sous réserve des dispositions impératives protégeant les consommateurs dans leur pays de résidence habituelle et des règles légales de compétence. Adressez vos réclamations à <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>. Consultez les <a href="https://daublo.github.io/eqease_privacy/impressum.html?lang=fr">mentions légales</a> pour les autres coordonnées.</p>
+<footer><a href="#top">Haut de page ↑</a><a href="https://daublo.github.io/fr.html">Retour à l’accueil</a><a href="privacy.html?lang=fr">Confidentialité</a><a href="impressum.html?lang=fr">Mentions légales</a></footer>
+</article>
+</main>
+<script>
+  (function () {
+    const lang = new URLSearchParams(location.search).get("lang");
+    const anchor = location.hash.slice(1).split("-")[0];
+    const browser = (navigator.language || "").toLowerCase().split("-")[0];
+    const selected = [lang, anchor, browser, "en"].find(code => ["de", "en", "fr"].includes(code));
+    document.documentElement.lang = selected;
+    document.querySelectorAll("article").forEach(article => { article.hidden = article.lang !== selected; });
+    document.querySelector('[data-language="' + selected + '"]').setAttribute("aria-current","page");
+    document.querySelector(".brand").href = "https://daublo.github.io/" + (selected === "de" ? "" : selected + ".html");
+    document.title = document.querySelector("article:not([hidden]) h1").textContent + " · EQEase";
+  })();
+</script>
 </body>
 </html>

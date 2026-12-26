@@ -3,537 +3,240 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EQEase - Datenschutzerklaerung / Privacy Policy</title>
-  <meta name="description" content="Datenschutzerklaerung und Privacy Policy der App EQEase.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>EQEase · Datenschutz bei EQEase · Privacy at EQEase · Confidentialité chez EQEase</title>
+  <link rel="alternate" hreflang="de" href="https://daublo.github.io/eqease_privacy/privacy.html?lang=de">
+<link rel="alternate" hreflang="en" href="https://daublo.github.io/eqease_privacy/privacy.html?lang=en">
+<link rel="alternate" hreflang="fr" href="https://daublo.github.io/eqease_privacy/privacy.html?lang=fr">
   <style>
-    :root {
-      --bg: #f6f7fb;
-      --card: #ffffff;
-      --text: #1d2433;
-      --muted: #5f6b7a;
-      --line: #e1e5ee;
-      --accent: #0d6f6b;
-      --accent-soft: #e3f3f1;
-      --max: 980px;
-    }
-
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: linear-gradient(180deg, #f9fafc 0%, var(--bg) 100%);
-      color: var(--text);
-      line-height: 1.55;
-    }
-
-    .wrap {
-      width: min(var(--max), 100% - 2rem);
-      margin: 2rem auto 4rem;
-    }
-
-    .hero {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 1.25rem 1.25rem 1rem;
-      box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
-    }
-
-    h1 {
-      margin: 0 0 0.5rem;
-      font-size: clamp(1.35rem, 2.2vw, 2rem);
-      line-height: 1.2;
-    }
-
-    .sub {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .switcher {
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-      margin-top: 1rem;
-    }
-
-    .switcher button {
-      border: 1px solid var(--line);
-      background: #fff;
-      color: var(--text);
-      border-radius: 999px;
-      padding: 0.45rem 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .switcher button[aria-pressed="true"] {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 1.25rem;
-      margin-top: 1rem;
-    }
-
-    h2 { margin-top: 1.5rem; font-size: 1.12rem; }
-    h3 { margin-top: 1.15rem; font-size: 1rem; }
-    p, ul { margin: 0.5rem 0; }
-    ul { padding-left: 1.1rem; }
-    a { color: var(--accent); }
-
-    .muted { color: var(--muted); }
-    .lang { display: none; }
-    .lang.active { display: block; }
-
-    .footer {
-      margin-top: 1rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
+    :root { color-scheme:light; --ink:#172539; --red:#ad2a24; --paper:#fff; --line:#e4e6e9; --muted:#526071 }
+    * { box-sizing:border-box }
+    body { font:1.04rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; background:#faf6f0; color:var(--ink); margin:0; overflow-wrap:anywhere }
+    h1,h2 { text-wrap:balance; letter-spacing:-.025em; line-height:1.2; hyphens:auto }
+    h1 { font-family:Georgia,serif; font-size:clamp(2rem,4vw,3rem); margin:1.1em 0 .4em }
+    h2 { font-size:clamp(1.25rem,2.4vw,1.52rem); margin:1.8em 0 .65em; scroll-margin-top:1.5rem }
+    a { color:var(--red); text-underline-offset:.18em }
+    a:hover,summary:hover { color:#731d1a }
+    :focus-visible { outline:3px solid #14529b; outline-offset:3px }
+    header,main { max-width:55rem; margin:auto; padding:0 1rem }
+    header,.languages,.crumbs,footer { display:flex; flex-wrap:wrap; align-items:center; gap:.3rem 1rem }
+    header { justify-content:space-between; padding-block:1.2rem }
+    .brand { display:flex; align-items:center; font-weight:850; letter-spacing:-.04em; font-size:1.45rem; color:var(--ink); text-decoration:none }
+    .brand span { color:var(--red) }
+    .languages { gap:.15rem }
+    .languages a { font-size:.88rem; font-weight:650; color:var(--ink); padding:.58rem .75rem; border-radius:2rem; text-decoration:none }
+    .languages [aria-current] { background:var(--ink); color:#fff }
+    article { padding:clamp(1.25rem,5vw,4rem); border:1px solid var(--line); background:var(--paper); border-radius:1.5rem; margin:0 0 3rem }
+    .crumbs,footer { font-size:.9rem; font-weight:600 }
+    .crumbs a,footer a { padding-block:.35rem }
+    .date { font-size:.94rem; color:var(--muted) }
+    details { background:#f7f5f1; padding:.7rem 1rem; border-radius:.8rem }
+    details nav { display:grid; gap:.45rem; padding:.8rem 0 }
+    summary { font-weight:650; cursor:pointer }
+    ul { padding-inline-start:1.4rem }
+    li { margin:.6em 0 }
+    li::marker { color:var(--red) }
+    footer { border-top:1px solid var(--line); margin-top:2rem; padding-top:1rem }
+    @media(max-width:34rem) { header { justify-content:center } article { padding:1.15rem } main { padding:0 .55rem } }
+    @media print { header,details,.crumbs,footer { display:none } body,article { background:white; border:0; padding:0; font-size:11pt } h2 { break-after:avoid } }
   </style>
 </head>
-<body>
-  <main class="wrap">
-    <section class="hero">
-      <h1>EQEase - Datenschutzerklaerung / Privacy Policy</h1>
-      <p class="sub">Diese Seite entspricht inhaltlich der Datenschutzerklaerung in der App.</p>
-      <div class="switcher" role="tablist" aria-label="Language switcher">
-        <button type="button" data-lang="de" aria-pressed="true">Deutsch</button>
-        <button type="button" data-lang="en" aria-pressed="false">English</button>
-        <button type="button" data-lang="fr" aria-pressed="false">Francais</button>
-      </div>
-    </section>
-
-    <section class="card lang active" data-lang="de">
-      <h2>Stand: 20.03.2026</h2>
-
-      <h2>1. Verantwortlicher</h2>
-      <p><strong>Louis Daub</strong><br>Muensterstr. 51, 88662 Ueberlingen, Deutschland<br><a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
-
-      <h2>2. Welche Daten wir verarbeiten</h2>
-      <h3>2.1 Konto und Identitaet</h3>
-      <ul>
-        <li>Benutzerkennung (Firebase UID)</li>
-        <li>Anmelde-E-Mail (bei E-Mail-Login)</li>
-        <li>Anzeigename (Apple/Google, falls bereitgestellt)</li>
-        <li>Benutzername</li>
-        <li>Pruefungswahl (F, M1-M4)</li>
-        <li>Auth-Provider (Apple, Google, E-Mail)</li>
-      </ul>
-
-      <h3>2.2 Lernfortschritt und Nutzung</h3>
-      <ul>
-        <li>Lernfortschritt pro Kapitel/Skill (Stabilitaet, Faelligkeit, Streak, abgeschlossene Levels)</li>
-        <li>XP-Werte (gesamt, taeglich, woechentlich) und Verlauf</li>
-        <li>Pruefungs-Scores (pro Exam)</li>
-        <li>Letzte Aktivitaet</li>
-        <li>Fragenbezogene Bearbeitungsdaten (z. B. Frage-ID, Kapitel, richtig/falsch, Zeitpunkt eines Versuchs)</li>
-        <li>Status im Fehlerkatalog pro Frage (z. B. rot/gelb) inklusive Aenderungen durch spaetere Wiederholungen</li>
-      </ul>
-
-      <h3>2.3 Ladungen und Abos</h3>
-      <ul>
-        <li>Batterieladungen und Regenerationszeit</li>
-        <li>Status des Plus-Abos (aktiv/nicht aktiv)</li>
-      </ul>
-
-      <h3>2.4 Freunde, Arena und Social-Funktionen</h3>
-      <ul>
-        <li>Freundesliste und Freundes-Anfragen</li>
-        <li>Friend-Code (Hash) und Benutzername fuer die Freundes-Suche</li>
-        <li>Fuer Freunde sichtbare Statistikwerte und Verlaufsausschnitte (z. B. Gesamt-, Tages- und Wochen-XP sowie Streaks)</li>
-        <li>Arena-Zuordnung und Wettbewerbsdaten (z. B. Saison, Gruppe, Liga, Rang, Account-Level, Wochen-XP, Streaks, letzter Arena-Ausgang)</li>
-        <li>Direktduell- und Shared-Quest-Anfragen (Beteiligte, Zeitpunkte, Bearbeitungs- bzw. Verfallsstatus)</li>
-        <li>Laufende oder abgeschlossene Direktduell- und Shared-Quest-Daten (z. B. Beteiligte, Anzeigename, Avatar, Start-/Endzeit, Start-XP, Challenge-Fortschritt, Ergebnis, Belohnungen, Cooldowns)</li>
-        <li>Push-Mitteilungs-Token, Installations-ID, Sprache/Locale und geraetebezogene Einstellungen fuer soziale Anfragen</li>
-      </ul>
-
-      <h3>2.5 Feedback</h3>
-      <ul>
-        <li>Dein Feedback-Text</li>
-        <li>Kontext zur Frage (z. B. Item-ID, Fragetext, Sprache)</li>
-        <li>App-Version und Build-Nummer</li>
-      </ul>
-
-      <h3>2.6 Lokale Einstellungen (nur auf dem Geraet)</h3>
-      <ul>
-        <li>App-Sprache</li>
-        <li>Audio-Einstellungen (Musik/SFX)</li>
-        <li>Optionale Diktierfunktion: Spracheingabe zur Texterkennung waehrend der Nutzung; wir speichern keine Audioaufnahmen dauerhaft auf unseren Servern.</li>
-      </ul>
-
-      <h3>2.7 Werbung (AdMob / Rewarded Ads)</h3>
-      <ul>
-        <li>Anzeigeninteraktionen (z. B. ob ein Rewarded-Video gestartet, angesehen oder abgebrochen wurde)</li>
-        <li>Geraete- und Verbindungsdaten (z. B. IP-Adresse, ungefaehre Region, Geraetemodell, Betriebssystem, Sprache, App-Version)</li>
-        <li>Pseudonyme Geraete-/Werbekennungen (z. B. Ad-ID, soweit verfuegbar) fuer Ausspielung und Messung von Werbung</li>
-        <li>Werbe- und Sicherheitssignale fuer Ausspielung, Frequenzsteuerung und Missbrauchsvermeidung</li>
-        <li>Technische Diagnosedaten (z. B. Absturz-, Leistungs- und sonstige Diagnosedaten) zur Stabilitaet, Fehlerbehebung und Missbrauchsvermeidung</li>
-        <li>Falls ATT-Einwilligung erteilt wird, kann AdMob die Werbe-ID (IDFA) fuer personalisierte Werbung und Messung verwenden.</li>
-      </ul>
-
-      <h2>3. Zwecke der Verarbeitung</h2>
-      <ul>
-        <li>Account erstellen und verwalten</li>
-        <li>Lernfortschritt speichern und synchronisieren</li>
-        <li>Offene Fehlerfragen kennzeichnen und kapitelbezogene bzw. zufaellige Lernsitzungen aus diesen Fragen bereitstellen</li>
-        <li>Freundes-Funktionen bereitstellen</li>
-        <li>Arena, Direktduelle und gemeinsame Quests bereitstellen sowie Ranglisten, Fortschritt, Ergebnisse, Belohnungen und Cooldowns berechnen</li>
-        <li>Soziale Anfragen per Push-Mitteilung zustellen, sofern dies auf dem Geraet aktiviert ist</li>
-        <li>Kaeufe und Abos aktivieren</li>
-        <li>Feedback bearbeiten und Inhalte verbessern</li>
-        <li>Rewarded-Werbung im Shop bereitstellen, um die App mitzufinanzieren</li>
-      </ul>
-
-      <h2>4. Rechtsgrundlagen (Art. 6 DSGVO)</h2>
-      <ul>
-        <li><strong>Vertragserfuellung</strong> (Art. 6 Abs. 1 lit. b): Konto, Fortschritt, Kaeufe</li>
-        <li><strong>Berechtigtes Interesse</strong> (Art. 6 Abs. 1 lit. f): Sicherheit, Fehleranalyse, Missbrauchsvermeidung, grundlegende nicht personalisierte Werbung</li>
-        <li><strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a): soweit rechtlich erforderlich, insbesondere fuer einwilligungsbeduerftige Werbeverarbeitung (z. B. EWR/UK/CH)</li>
-      </ul>
-
-      <h2>5. Empfaenger und Dienstleister</h2>
-      <ul>
-        <li><strong>Firebase (Google)</strong> fuer Authentifizierung, Datenbank und Push-Zustellung</li>
-        <li><strong>Apple</strong> (Sign in with Apple, In-App-Kaeufe, Apple Push Notification service)</li>
-        <li><strong>Google</strong> (Sign in with Google)</li>
-        <li><strong>Google AdMob</strong> fuer Rewarded Ads<br>
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklaerung</a>,
-          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Partner-Sites/Apps</a>
-        </li>
-      </ul>
-      <p>Daten koennen in Drittländer (z. B. USA) uebermittelt werden. In solchen Faellen stuetzen wir uns auf geeignete Garantien wie Standardvertragsklauseln.</p>
-
-      <h2>6. Sichtbarkeit fuer andere Nutzer</h2>
-      <ul>
-        <li>Benutzername und Friend-Code sind fuer eingeloggte Nutzer sichtbar (Freundes-Suche).</li>
-        <li>Bestaetigte Freunde koennen bestimmte Statistikwerte und Verlaufsausschnitte sehen (z. B. Gesamt-, Tages- und Wochen-XP sowie Streaks).</li>
-        <li>Nutzer derselben Arena-Gruppe koennen deinen Anzeigenamen, Avatar, Rang sowie wettbewerbsbezogene Werte wie Account-Level, Wochen-XP und Streak sehen.</li>
-        <li>In Direktduellen und Shared Quests kann der jeweils andere Teilnehmer deinen Anzeigenamen, Avatar und den fuer die jeweilige Challenge relevanten Fortschritt bzw. das Ergebnis sehen.</li>
-      </ul>
-
-      <h2>7. Speicherdauer</h2>
-      <p>Wir speichern Daten grundsaetzlich, solange dein Account aktiv ist. Auf Wunsch loeschen wir deine Daten. Bestimmte Daten (z. B. Feedback) koennen aus Nachweis- oder Qualitaetsgruenden laenger gespeichert werden, jedoch anonymisiert oder mit minimalen Identifikatoren.</p>
-      <p>Fragenbezogene Bearbeitungsdaten und Fehlerkatalog-Status werden zur Bereitstellung der Lernfunktionen mit deinem Account verknuepft gespeichert und bei Accountloeschung oder auf Anfrage geloescht.</p>
-      <p>Soziale Anfrage-Dokumente werden in der Regel nach Bearbeitung oder Ablauf entfernt. Benachrichtigungs-Installationen werden geloescht, wenn Benachrichtigungen deaktiviert werden oder ein Token ungueltig wird.</p>
-
-      <h2>8. Deine Rechte</h2>
-      <ul>
-        <li>Auskunft</li>
-        <li>Berichtigung</li>
-        <li>Loeschung</li>
-        <li>Einschraenkung der Verarbeitung</li>
-        <li>Datenuebertragbarkeit</li>
-        <li>Widerspruch gegen die Verarbeitung</li>
-        <li>Beschwerde bei einer Aufsichtsbehoerde</li>
-      </ul>
-
-      <h2>9. Widerruf von Einwilligungen</h2>
-      <p>Falls wir eine Einwilligung einholen, kannst du sie jederzeit mit Wirkung fuer die Zukunft widerrufen (z. B. in der App ueber Einstellungen > Rechtliches > Datenschutzoptionen Werbung).</p>
-
-      <h2>10. Aenderungen</h2>
-      <p>Wir koennen diese Datenschutzerklaerung bei Bedarf anpassen. Die aktuelle Version ist in der App und auf dieser Seite abrufbar.</p>
-    </section>
-
-    <section class="card lang" data-lang="en">
-      <h2>Last updated: 2026-03-20</h2>
-
-      <h2>1. Controller</h2>
-      <p><strong>Louis Daub</strong><br>Muensterstr. 51, 88662 Ueberlingen, Germany<br><a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
-
-      <h2>2. Data we process</h2>
-      <h3>2.1 Account and identity</h3>
-      <ul>
-        <li>User identifier (Firebase UID)</li>
-        <li>Sign-in email (for email login)</li>
-        <li>Display name (Apple/Google, if provided)</li>
-        <li>Username</li>
-        <li>Exam selection (F, M1-M4)</li>
-        <li>Auth provider (Apple, Google, Email)</li>
-      </ul>
-
-      <h3>2.2 Learning progress and usage</h3>
-      <ul>
-        <li>Progress per skill (stability, due dates, streaks, completed levels)</li>
-        <li>XP values (total, daily, weekly) and history</li>
-        <li>Exam scores (per exam)</li>
-        <li>Last active timestamp</li>
-        <li>Question-level attempt data (e.g. question ID, chapter, correct/incorrect, attempt timestamp)</li>
-        <li>Per-question error catalog status (e.g. red/yellow), including status changes after later retries</li>
-      </ul>
-
-      <h3>2.3 Charges and subscriptions</h3>
-      <ul>
-        <li>Battery charges and regeneration time</li>
-        <li>Plus subscription status (active/inactive)</li>
-      </ul>
-
-      <h3>2.4 Friends, arena, and social features</h3>
-      <ul>
-        <li>Friend list and friend requests</li>
-        <li>Friend code (hash) and username for friend search</li>
-        <li>Stats and recent history visible to friends (e.g. total, daily, and weekly XP, plus streaks)</li>
-        <li>Arena assignment and competition data (e.g. season, group, league, rank, account level, weekly XP, streaks, previous arena outcome)</li>
-        <li>Direct duel and shared quest requests (participants, timestamps, status or expiry)</li>
-        <li>Active or completed direct duel and shared quest data (e.g. participants, display name, avatar, start/end time, starting XP, challenge progress, result, rewards, cooldowns)</li>
-        <li>Push notification tokens, installation ID, locale, and per-device settings for social requests</li>
-      </ul>
-
-      <h3>2.5 Feedback</h3>
-      <ul>
-        <li>Your feedback message</li>
-        <li>Question context (e.g. item ID, prompt, language)</li>
-        <li>App version and build number</li>
-      </ul>
-
-      <h3>2.6 Local settings (device only)</h3>
-      <ul>
-        <li>App language</li>
-        <li>Audio settings (music/SFX)</li>
-        <li>Optional dictation feature: voice input for speech-to-text while using the app; we do not permanently store audio recordings on our servers.</li>
-      </ul>
-
-      <h3>2.7 Advertising (AdMob / rewarded ads)</h3>
-      <ul>
-        <li>Ad interaction events (e.g. whether a rewarded video was started, viewed, or closed)</li>
-        <li>Device and connection data (e.g. IP address, approximate region, device model, operating system, language, app version)</li>
-        <li>Pseudonymous device/advertising identifiers (e.g. Ad ID, where available) for ad delivery and measurement</li>
-        <li>Advertising and security signals required for delivery, frequency capping, and fraud prevention</li>
-        <li>Technical diagnostic data (e.g. crash, performance, and other diagnostic data) for stability, troubleshooting, and abuse prevention</li>
-        <li>If ATT permission is granted, AdMob may use the advertising identifier (IDFA) for personalized ads and measurement.</li>
-      </ul>
-
-      <h2>3. Purposes</h2>
-      <ul>
-        <li>Create and manage your account</li>
-        <li>Store and sync your learning progress</li>
-        <li>Mark open error questions and provide chapter-based or random learning sessions from those questions</li>
-        <li>Provide friend features</li>
-        <li>Provide arena rankings, direct duels, and shared quests and calculate progress, results, rewards, and cooldowns</li>
-        <li>Deliver push notifications for social requests when enabled on your device</li>
-        <li>Activate purchases and subscriptions</li>
-        <li>Review feedback and improve content</li>
-        <li>Deliver rewarded ads in the shop to help finance the app</li>
-      </ul>
-
-      <h2>4. Legal bases (GDPR Art. 6)</h2>
-      <ul>
-        <li><strong>Contract performance</strong> (Art. 6(1)(b)): account, progress, purchases</li>
-        <li><strong>Legitimate interest</strong> (Art. 6(1)(f)): security, error analysis, abuse prevention, basic non-personalized ad delivery</li>
-        <li><strong>Consent</strong> (Art. 6(1)(a)): where legally required, especially for consent-based advertising processing (e.g. EEA/UK/CH)</li>
-      </ul>
-
-      <h2>5. Recipients and service providers</h2>
-      <ul>
-        <li><strong>Firebase (Google)</strong> for authentication, database, and push delivery</li>
-        <li><strong>Apple</strong> (Sign in with Apple, in-app purchases, Apple Push Notification service)</li>
-        <li><strong>Google</strong> (Sign in with Google)</li>
-        <li><strong>Google AdMob</strong> for rewarded ads<br>
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>,
-          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Partner sites/apps</a>
-        </li>
-      </ul>
-      <p>Data may be transferred to third countries (e.g. the US). In such cases we rely on appropriate safeguards such as Standard Contractual Clauses.</p>
-
-      <h2>6. Visibility to other users</h2>
-      <ul>
-        <li>Your username and friend code are visible to logged-in users for friend search.</li>
-        <li>Confirmed friends can see certain stats and recent history (e.g. total, daily, and weekly XP, plus streaks).</li>
-        <li>Users in the same arena group can see your display name, avatar, rank, and competition-related values such as account level, weekly XP, and streak.</li>
-        <li>In direct duels and shared quests, the other participant can see your display name, avatar, and the progress or result relevant to that challenge.</li>
-      </ul>
-
-      <h2>7. Retention</h2>
-      <p>We store data as long as your account is active. You can request deletion. Some data (e.g. feedback) may be retained longer for evidence or quality purposes, but will be anonymized or minimized.</p>
-      <p>Question-level attempt data and error catalog status are stored linked to your account to provide learning features and are deleted upon account deletion or upon request.</p>
-      <p>Social request documents are generally removed after they expire or are resolved. Notification installations are deleted when notifications are disabled or a token becomes invalid.</p>
-
-      <h2>8. Your rights</h2>
-      <ul>
-        <li>Access</li>
-        <li>Rectification</li>
-        <li>Deletion</li>
-        <li>Restriction of processing</li>
-        <li>Data portability</li>
-        <li>Object to processing</li>
-        <li>Lodge a complaint with a supervisory authority</li>
-      </ul>
-
-      <h2>9. Withdrawal of consent</h2>
-      <p>If we request consent, you can withdraw it at any time with future effect (e.g. via Settings > Legal > Ad privacy options in the app).</p>
-
-      <h2>10. Changes</h2>
-      <p>We may update this policy as needed. The current version is available in the app and on this page.</p>
-    </section>
-
-    <section class="card lang" data-lang="fr">
-      <h2>Derniere mise a jour : 20/03/2026</h2>
-
-      <h2>1. Responsable du traitement</h2>
-      <p><strong>Louis Daub</strong><br>Muensterstr. 51, 88662 Ueberlingen, Allemagne<br><a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
-
-      <h2>2. Donnees que nous traitons</h2>
-      <h3>2.1 Compte et identite</h3>
-      <ul>
-        <li>Identifiant utilisateur (Firebase UID)</li>
-        <li>E-mail de connexion (connexion par e-mail)</li>
-        <li>Nom d'affichage (Apple/Google, si fourni)</li>
-        <li>Nom d'utilisateur</li>
-        <li>Examen selectionne (F, M1-M4)</li>
-        <li>Fournisseur d'authentification (Apple, Google, E-mail)</li>
-      </ul>
-
-      <h3>2.2 Progression et usage</h3>
-      <ul>
-        <li>Progression par competence (stabilite, echeances, streaks, niveaux termines)</li>
-        <li>XP (total, quotidien, hebdomadaire) et historique</li>
-        <li>Scores d'examen (par epreuve)</li>
-        <li>Date de derniere activite</li>
-        <li>Donnees de tentatives au niveau question (p. ex. identifiant de question, chapitre, correct/incorrect, horodatage)</li>
-        <li>Statut par question dans le catalogue d'erreurs (p. ex. rouge/jaune), y compris les changements apres des repetitions ulterieures</li>
-      </ul>
-
-      <h3>2.3 Charges et abonnements</h3>
-      <ul>
-        <li>Charges de batterie et temps de regeneration</li>
-        <li>Statut de l'abonnement Plus (actif/inactif)</li>
-      </ul>
-
-      <h3>2.4 Amis, arene et social</h3>
-      <ul>
-        <li>Liste d'amis et demandes d'amis</li>
-        <li>Code ami (hash) et nom d'utilisateur pour la recherche d'amis</li>
-        <li>Statistiques et extraits d'historique visibles par les amis (ex. XP total, quotidien et hebdomadaire, ainsi que les streaks)</li>
-        <li>Affectation en arene et donnees de competition (ex. saison, groupe, ligue, rang, niveau de compte, XP hebdomadaire, streaks, dernier resultat d'arene)</li>
-        <li>Demandes de duel direct et de quete partagee (participants, horodatages, statut ou expiration)</li>
-        <li>Donnees actives ou finalisees de duel direct et de quete partagee (ex. participants, nom affiche, avatar, debut/fin, XP de depart, progression du defi, resultat, recompenses, cooldowns)</li>
-        <li>Jetons de notification push, identifiant d'installation, langue/locale et reglages par appareil pour les demandes sociales</li>
-      </ul>
-
-      <h3>2.5 Feedback</h3>
-      <ul>
-        <li>Message de feedback</li>
-        <li>Contexte de la question (ID, enonce, langue)</li>
-        <li>Version et build de l'app</li>
-      </ul>
-
-      <h3>2.6 Reglages locaux (sur l'appareil)</h3>
-      <ul>
-        <li>Langue de l'app</li>
-        <li>Reglages audio (musique/SFX)</li>
-        <li>Fonction de dictee optionnelle : saisie vocale pour la transcription pendant l'utilisation ; nous ne stockons pas durablement les enregistrements audio sur nos serveurs.</li>
-      </ul>
-
-      <h3>2.7 Publicite (AdMob / annonces recompensees)</h3>
-      <ul>
-        <li>Interactions publicitaires (ex. lancement, visionnage, fermeture d'une video recompensee)</li>
-        <li>Donnees appareil/connexion (ex. adresse IP, region approximative, modele d'appareil, OS, langue, version)</li>
-        <li>Identifiants pseudonymes d'appareil/publicitaires (ex. Ad ID, lorsque disponible) pour la diffusion et la mesure publicitaire</li>
-        <li>Signaux publicitaires et de securite necessaires a la diffusion, au plafonnement et a la prevention de la fraude</li>
-        <li>Donnees techniques de diagnostic (ex. crash, performance et autres diagnostics) pour la stabilite, la correction d'erreurs et la prevention des abus</li>
-        <li>Si l'autorisation ATT est accordee, AdMob peut utiliser l'identifiant publicitaire (IDFA) pour la personnalisation des annonces et la mesure.</li>
-      </ul>
-
-      <h2>3. Finalites</h2>
-      <ul>
-        <li>Creer et gerer ton compte</li>
-        <li>Stocker et synchroniser ta progression</li>
-        <li>Marquer les questions en erreur ouvertes et proposer des sessions d'apprentissage par chapitre ou aleatoires a partir de ces questions</li>
-        <li>Proposer les fonctions d'amis</li>
-        <li>Proposer l'arene, les duels directs et les quetes partagees, et calculer classements, progression, resultats, recompenses et cooldowns</li>
-        <li>Envoyer des notifications push pour les demandes sociales lorsque cette option est activee sur ton appareil</li>
-        <li>Activer achats et abonnements</li>
-        <li>Analyser les feedbacks et ameliorer le contenu</li>
-        <li>Diffuser des annonces recompensees dans la boutique pour financer l'app</li>
-      </ul>
-
-      <h2>4. Bases legales (RGPD art. 6)</h2>
-      <ul>
-        <li><strong>Execution du contrat</strong> (art. 6(1)(b)) : compte, progression, achats</li>
-        <li><strong>Interet legitime</strong> (art. 6(1)(f)) : securite, analyse d'erreurs, prevention des abus, publicite non personnalisee de base</li>
-        <li><strong>Consentement</strong> (art. 6(1)(a)) : lorsque la loi l'exige, notamment pour la publicite soumise au consentement (EEE/UK/CH)</li>
-      </ul>
-
-      <h2>5. Destinataires et prestataires</h2>
-      <ul>
-        <li><strong>Firebase (Google)</strong> pour l'authentification, la base de donnees et l'envoi de notifications push</li>
-        <li><strong>Apple</strong> (Sign in with Apple, achats integres, Apple Push Notification service)</li>
-        <li><strong>Google</strong> (Sign in with Google)</li>
-        <li><strong>Google AdMob</strong> pour les annonces recompensees<br>
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Regles de confidentialite</a>,
-          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Sites/apps partenaires</a>
-        </li>
-      </ul>
-      <p>Des transferts vers des pays tiers (ex. Etats-Unis) peuvent avoir lieu. Dans ce cas, nous utilisons des garanties appropriees, notamment les clauses contractuelles types.</p>
-
-      <h2>6. Visibilite pour les autres utilisateurs</h2>
-      <ul>
-        <li>Ton nom d'utilisateur et ton code ami sont visibles pour les utilisateurs connectes afin de permettre la recherche d'amis.</li>
-        <li>Les amis confirmes peuvent voir certaines statistiques et extraits d'historique (ex. XP total, quotidien et hebdomadaire, ainsi que les streaks).</li>
-        <li>Les utilisateurs du meme groupe d'arene peuvent voir ton nom affiche, ton avatar, ton rang et des valeurs de competition comme le niveau de compte, l'XP hebdomadaire et le streak.</li>
-        <li>Dans les duels directs et les quetes partagees, l'autre participant peut voir ton nom affiche, ton avatar et la progression ou le resultat pertinent pour ce defi.</li>
-      </ul>
-
-      <h2>7. Duree de conservation</h2>
-      <p>Nous conservons les donnees tant que ton compte est actif. Tu peux demander la suppression. Certaines donnees (ex. feedback) peuvent etre conservees plus longtemps pour des raisons de preuve ou de qualite, de maniere anonymisee ou minimisee.</p>
-      <p>Les donnees de tentatives par question et le statut du catalogue d'erreurs sont conserves avec ton compte pour fournir les fonctionnalites d'apprentissage et sont supprimes lors de la suppression du compte ou sur demande.</p>
-      <p>Les documents de demandes sociales sont en general supprimes apres expiration ou traitement. Les installations de notification sont supprimees lorsque les notifications sont desactivees ou qu'un jeton devient invalide.</p>
-
-      <h2>8. Tes droits</h2>
-      <ul>
-        <li>Acces</li>
-        <li>Rectification</li>
-        <li>Suppression</li>
-        <li>Limitation du traitement</li>
-        <li>Portabilite des donnees</li>
-        <li>Opposition au traitement</li>
-        <li>Reclamation aupres d'une autorite de controle</li>
-      </ul>
-
-      <h2>9. Retrait du consentement</h2>
-      <p>Si nous demandons un consentement, tu peux le retirer a tout moment avec effet pour l'avenir (ex. via Reglages > Mentions legales > Options de confidentialite des publicites dans l'app).</p>
-
-      <h2>10. Modifications</h2>
-      <p>Nous pouvons mettre a jour cette politique si necessaire. La version actuelle est disponible dans l'app et sur cette page.</p>
-    </section>
-
-    <p class="footer">EQEase - Public legal page for AdMob / UMP requirements.</p>
-  </main>
-
-  <script>
-    (function () {
-      const buttons = Array.from(document.querySelectorAll('.switcher button'));
-      const sections = Array.from(document.querySelectorAll('.lang'));
-
-      function setLanguage(lang) {
-        sections.forEach((section) => {
-          section.classList.toggle('active', section.dataset.lang === lang);
-        });
-        buttons.forEach((button) => {
-          button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
-        });
-        document.documentElement.lang = lang;
-        const url = new URL(window.location.href);
-        url.searchParams.set('lang', lang);
-        window.history.replaceState({}, '', url.toString());
-      }
-
-      buttons.forEach((button) => {
-        button.addEventListener('click', () => setLanguage(button.dataset.lang));
-      });
-
-      const fromQuery = new URLSearchParams(window.location.search).get('lang');
-      const browserLang = (navigator.language || 'de').slice(0, 2).toLowerCase();
-      const initial = ['de', 'en', 'fr'].includes(fromQuery) ? fromQuery : (['de', 'en', 'fr'].includes(browserLang) ? browserLang : 'de');
-      setLanguage(initial);
-    })();
-  </script>
+<body id="top">
+<header>
+  <a class="brand" href="https://daublo.github.io/" aria-label="EQEase">EQ<span>Ease</span></a>
+  <nav class="languages" aria-label="Sprache · Language · Langue"><a href="privacy.html?lang=de#de" lang="de" hreflang="de" data-language="de">Deutsch</a>
+<a href="privacy.html?lang=en#en" lang="en" hreflang="en" data-language="en">English</a>
+<a href="privacy.html?lang=fr#fr" lang="fr" hreflang="fr" data-language="fr">Français</a></nav>
+</header>
+<main>
+<article id="de" lang="de" data-document="privacy">
+<nav class="crumbs"><a href="https://daublo.github.io/index.html">Zur Startseite</a><a href="terms.html?lang=de">Nutzungsbedingungen</a><a href="impressum.html?lang=de">Impressum</a></nav>
+<h1>Datenschutz bei EQEase</h1>
+<p class="date"><time datetime="2026-12-27">Stand 27. Dezember 2026</time></p>
+<details><summary>Inhalt</summary><nav><a href="#de-1">1. Verantwortlicher und Geltungsbereich</a>
+<a href="#de-2">2. Beim Besuch der Website</a>
+<a href="#de-3">3. Anmeldung und Profil</a>
+<a href="#de-4">4. Lernen, Energie und Käufe</a>
+<a href="#de-5">5. Sichtbarkeit und Mitteilungen</a>
+<a href="#de-6">6. Diktat und Gerätezugriffe</a>
+<a href="#de-7">7. Freiwillige Werbevideos</a>
+<a href="#de-8">8. Kontakt, Feedback und Meldungen</a>
+<a href="#de-9">9. Empfänger und Verarbeitung außerhalb des EWR</a>
+<a href="#de-10">10. Speicherung und Löschung</a>
+<a href="#de-11">11. Deine Rechte</a></nav></details>
+<h2 id="de-1">1. Verantwortlicher und Geltungsbereich</h2>
+<p>Louis Daub<br>
+Münsterstraße 12<br>
+88662 Überlingen<br>
+Deutschland<br>
+<a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
+<p>Diese Hinweise betreffen die EQEase-App, die Website und die zugehörigen Informationsseiten. Sie beschreiben auch die als Vorschau gekennzeichnete Version 1.1. Die jeweilige Verarbeitung beginnt erst, wenn die betreffende Funktion in deiner Version verfügbar ist und genutzt wird.</p>
+<h2 id="de-2">2. Beim Besuch der Website</h2>
+<p>GitHub Pages stellt die Seiten bereit. Dein Browser verbindet sich mit GitHub und übermittelt dabei insbesondere IP-Adresse, Zeitpunkt, angeforderte Adresse und technische HTTP-Angaben. GitHub protokolliert IP-Adressen zu Sicherheitszwecken. Unser berechtigtes Interesse ist der sichere und zuverlässige Betrieb der Seiten (Art. 6 Abs. 1 lit. f DSGVO). Die Protokolle verwaltet GitHub für die zur Bereitstellung, Sicherheit und Erfüllung rechtlicher Pflichten erforderliche Zeit. Näheres in den <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub-Datenschutzhinweisen</a>.</p>
+<p>Die Seiten verwenden Systemschriften, keine eingebundenen Werbe- oder Analysewerkzeuge und keine eigenen Tracking-Cookies. Die Sprachanzeige richtet sich nach dem gewählten Link oder der Browsersprache. Externe Links, etwa zum App Store, öffnen den jeweiligen Dienst erst beim Anklicken.</p>
+<h2 id="de-3">3. Anmeldung und Profil</h2>
+<p>Für den Lerndienst sind ein Konto, ein Benutzername und eine Prüfungswahl erforderlich. Ohne diese Angaben können wir den persönlichen Lernpfad nicht bereitstellen. Für den Websitebesuch brauchst du kein Konto.</p>
+<ul><li>Firebase Authentication verarbeitet deine Kennung, das Anmeldeverfahren, gegebenenfalls E-Mail-Adresse und Authentifizierungsdaten. Bei Apple oder Google können Anbieterkennung, Name und freigegebene E-Mail-Adresse vom jeweiligen Anbieter stammen. Bei Apple kann dies eine Weiterleitungsadresse sein.</li><li>Wir speichern Profilname, Freundescode, gewählte Prüfung, gegebenenfalls Avatar und Rang, Zeitpunkte von Erstellung und Aktivität und ab Version 1.1 den Stand der Einrichtung. Bei ausdrücklicher Annahme der Nutzungsbedingungen speichern wir die Fassung und den serverseitigen Zeitpunkt für das Konto.</li><li>IP-Adresse, technische Anmeldeinformationen und Nachweise über die App-Instanz dienen dem Zugriffsschutz und der Abwehr von Missbrauch. Dazu verwenden wir unter anderem Firebase App Check und, auf unterstützten Geräten, Apple App Attest.</li></ul>
+<p>Konto und Profil dienen der Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO). Schutz des Dienstes und Nachweis der Vereinbarung sind berechtigte Interessen (lit. f). Die Annahme der Nutzungsbedingungen ist keine Einwilligung in Werbung.</p>
+<h2 id="de-4">4. Lernen, Energie und Käufe</h2>
+<p>Wir verarbeiten Prüfungs-, Kapitel-, Themen- und Aufgabenkennungen, Bearbeitungszeitpunkte, richtig oder falsch, Fehlerkategorien, Wiederholungsstand und Fälligkeit, abgeschlossene Level, XP, Lernserien, Statistiken und Energie einschließlich der Ladezeiten. Das dient dem persönlichen Lernplan, der Wiederholung und der Synchronisation (Art. 6 Abs. 1 lit. b DSGVO). Die Auswahl der nächsten Aufgaben hat keine rechtliche oder ähnlich erhebliche Wirkung.</p>
+<p>Sprach- und Audioeinstellungen, lokale Übungsnotizen, Schreibentwürfe und die persönliche Sammlung des Entscheidungsquiz bleiben in der App auf dem Gerät. Die reguläre Synchronisation einzelner Lösungsversuche überträgt keinen ausformulierten Antworttext. Nicht alle lokal gespeicherten Daten lassen sich auf einem anderen Gerät wiederherstellen.</p>
+<p>Apple wickelt Käufe ab. Zur Prüfung und Gutschrift verarbeiten wir Produkt-, Transaktions- und ursprüngliche Transaktionskennung, Kontozuordnung, Kauf- und gegebenenfalls Ablauf- oder Widerrufsinformationen, Abostatus, Guthaben und die Summe gutgeschriebener Käufe. Vollständige Kartendaten erhalten wir von Apple nicht. Die Grundlagen sind Vertragserfüllung und unser berechtigtes Interesse, doppelte Gutschriften und Missbrauch zu verhindern (Art. 6 Abs. 1 lit. b und f DSGVO).</p>
+<h2 id="de-5">5. Sichtbarkeit und Mitteilungen</h2>
+<ul><li>Angemeldete Nutzer können Profilname und Freundescode für die Suche sehen. Verwende ein Pseudonym. Bestätigte Freunde können Statistikwerte und Verlaufsausschnitte sehen, etwa XP und Lernserien.</li><li>Bei Teilnahme an Arena, Duellen und gemeinsamen Aufgaben verarbeiten wir Anfragen, Zugehörigkeit, Zeiträume, Ergebnisse, Belohnungen und Sperrzeiten. Die jeweiligen Teilnehmer sehen Namen, gegebenenfalls Avatar, Rang und wettbewerbsbezogene Fortschritte.</li><li>Wenn du im Entscheidungsquiz einen Rekord freigibst, senden wir die Aufgabenreihenfolge und Antworten zur Auswertung an den Server. Gespeichert werden die besten Ergebnisse mit Zeitangaben je Ausgabe und Reihe für bestätigte Freunde.</li><li>Bei freigegebenen Benachrichtigungen nutzen wir Installationskennung, Push-Token, Geräteplattform, Sprache, Kontokennung und deine Auswahl für Freundesanfragen, Duelle und gemeinsame Aufgaben. Die Zustellung läuft über Firebase Cloud Messaging und den Apple Push Notification service. Hinweise können auf dem Sperrbildschirm erscheinen.</li></ul>
+<p>Soziale Funktionen dienen der Vertragserfüllung bei ihrer Nutzung (Art. 6 Abs. 1 lit. b DSGVO). Das gilt auch für die von dir angeforderten Mitteilungen. Soweit eine Einwilligung erforderlich ist, gilt lit. a. Du kannst Mitteilungen in der App und in iOS ausschalten.</p>
+<h2 id="de-6">6. Diktat und Gerätezugriffe</h2>
+<p>Die freiwillige Diktierfunktion verwendet Mikrofon und Apple-Spracherkennung nur nach deiner Freigabe. <strong>Ab Version 1.1</strong> fordert die Diktierfunktion in EQEase ausschließlich Erkennung auf dem Gerät an. Ist sie nicht verfügbar, kannst du tippen. Bei älteren Versionen kann Apple Audiodaten zur Erkennung an seine Server übermitteln. EQEase speichert keine Tonaufnahmen auf dem eigenen Server. Das iOS-Tastaturdiktat unterliegt den Einstellungen von Apple.</p>
+<p>Du kannst die Berechtigungen jederzeit in iOS entziehen. Grundlage der optionalen Verarbeitung ist Art. 6 Abs. 1 lit. a DSGVO. Für Speicherung und Zugriff auf deinem Gerät gilt, soweit anwendbar, § 25 TDDDG. Technisch notwendige Vorgänge für ausdrücklich gewünschte Funktionen erfolgen im Rahmen der gesetzlichen Ausnahme. Für andere Zugriffe holen wir die erforderliche Einwilligung ein.</p>
+<h2 id="de-7">7. Freiwillige Werbevideos</h2>
+<p>Wir verwenden Google AdMob für optionale Werbevideos zur Finanzierung des kostenlosen Angebots und Googles User Messaging Platform zur Verwaltung von Datenschutzentscheidungen. Bereits für die Abfrage der Auswahlmöglichkeiten können Verbindungs-, Geräte- und Einwilligungsinformationen verarbeitet werden. Anzeigen können bei Verfügbarkeit vorgeladen werden.</p>
+<p>Bei der Bereitstellung und Messung von Werbung kann Google unter anderem IP-Adresse, ungefähre Region, Gerät und Betriebssystem, Sprache, App-Version, pseudonyme Kennungen, Anzeigenaufrufe und Interaktionen, Erfolgs-, Diagnose- und Sicherheitssignale verarbeiten. Für appübergreifendes Tracking und den Zugriff auf die Werbe-ID ist zusätzlich die iOS-Freigabe erforderlich. Abhängig von deiner Auswahl können eingeschränkte oder keine Anzeigen verfügbar sein.</p>
+<p>Einwilligungspflichtige Werbung und Gerätezugriffe stützen sich auf deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG). Für erforderliche Nachweise gesetzlicher Pflichten gilt lit. c. Für den technisch notwendigen Betrieb, IT-Sicherheit und Betrugsschutz gilt lit. f, soweit zulässig. Du kannst deine Entscheidung über die verfügbaren Datenschutzoptionen der App und die iOS-Tracking-Einstellungen ändern. Mehr zu <a href="https://policies.google.com/technologies/partner-sites">Google auf Partnerseiten und in Apps</a>.</p>
+<h2 id="de-8">8. Kontakt, Feedback und Meldungen</h2>
+<p>Bei Kontakt verarbeiten wir die mitgeteilten Daten und deine Nachricht. In der App kommen Kontokennung, Zeitpunkt, Sprache, Version und Build sowie je nach Anlass Fragenkennung, Aufgabentext, Kapitel, Quelle und Ergebnis oder die verfügbare Anzeigenreferenz hinzu. Wir beantworten Anfragen, prüfen Meldungen und korrigieren Fehler (Art. 6 Abs. 1 lit. b oder f DSGVO). Bitte sende keine vertraulichen Fälle, Zugangsdaten oder vollständigen Zahlungsdaten.</p>
+<h2 id="de-9">9. Empfänger und Verarbeitung außerhalb des EWR</h2>
+<p>Google stellt Firebase Authentication, Cloud Firestore, Cloud Functions, App Check und Cloud Messaging für Anmeldung, Speicherung, Serverfunktionen und Mitteilungen bereit. Für den Support wird Gmail verwendet. Je nach Funktion sind auch Apple, Google Sign-In, Google AdMob, die im Einwilligungsdialog genannten Werbepartner und GitHub beteiligt. Je nach Dienst handeln diese als Auftragsverarbeiter oder für eigene Zwecke als eigenständige Verantwortliche.</p>
+<p>Eine Verarbeitung auch in den USA ist möglich. Für Übermittlungen außerhalb des EWR kommen, soweit jeweils anwendbar, Angemessenheitsbeschlüsse der EU-Kommission einschließlich des EU-US Data Privacy Framework für aktiv zertifizierte Empfänger oder geeignete Garantien wie EU-Standardvertragsklauseln und erforderliche ergänzende Maßnahmen in Betracht. Informationen zu den konkret eingesetzten Garantien und eine Kopie kannst du bei uns anfordern. Siehe auch <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://policies.google.com/privacy">Google</a> und <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
+<h2 id="de-10">10. Speicherung und Löschung</h2>
+<p>Kontodaten, Lernstand, soziale Daten, Vertragsnachweis und Kaufzuordnungen halten wir für die Dauer des Kontos vor. Über die Einstellungen kannst du dein Konto löschen. Der Dienst entfernt das aktive Profil, zugeordnete Lern- und Kaufdaten, Freundesverbindungen, Feedback und Push-Zuordnungen. Das lokale Kontoverzeichnis wird auf dem löschenden Gerät entfernt. Abmelden allein löscht den lokalen Lernstand nicht. Auf anderen Geräten können lokale Kopien und in Gerätesicherungen weitere Daten verbleiben.</p>
+<p>Firebase Authentication bewahrt protokollierte IP-Adressen laut Google einige Wochen auf. Nach Auslösen der Löschung können andere Anmeldedaten in Live- und Sicherungssystemen von Firebase noch bis zu 180 Tage zur Entfernung benötigen. Installationskennungen der SDKs sind von der Kontokennung getrennt. Die Entfernung einer Push-Zuordnung löscht nicht automatisch die Firebase-Installationskennung. Apple verwaltet Käufe und Abos separat.</p>
+<p>Supportkorrespondenz bewahren wir auf, solange dies zur Bearbeitung erforderlich ist. Sicherheitsprotokolle dienen der Fehler- und Missbrauchsaufklärung. Die Dauer richtet sich nach dem konkreten Vorfall und den Aufbewahrungsregeln des Dienstes. Bei gesetzlichen Aufbewahrungspflichten oder erforderlichen Rechtsnachweisen speichern wir nur die dafür benötigten Angaben bis zum Ablauf der gesetzlichen Fristen bzw. bis zur Klärung geltend gemachter Ansprüche (Art. 6 Abs. 1 lit. c oder f DSGVO).</p>
+<h2 id="de-11">11. Deine Rechte</h2>
+<p>Du kannst Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit im gesetzlichen Umfang verlangen. Einwilligungen kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der vorherigen Verarbeitung bleibt unberührt.</p>
+<p><strong>Widerspruch</strong> gegen eine Verarbeitung aufgrund berechtigter Interessen ist aus Gründen deiner besonderen Situation möglich. Gegen Direktwerbung kannst du jederzeit ohne Begründung widersprechen.</p>
+<p>Wende dich an <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere am Ort deines gewöhnlichen Aufenthalts, Arbeitsplatzes oder des mutmaßlichen Verstoßes. In Baden-Württemberg ist dies der <a href="https://www.baden-wuerttemberg.datenschutz.de/">Landesbeauftragte für den Datenschutz und die Informationsfreiheit</a>.</p>
+<footer><a href="#top">Nach oben ↑</a><a href="https://daublo.github.io/index.html">Zur Startseite</a><a href="terms.html?lang=de">Nutzungsbedingungen</a><a href="impressum.html?lang=de">Impressum</a></footer>
+</article>
+<article id="en" lang="en" data-document="privacy">
+<nav class="crumbs"><a href="https://daublo.github.io/en.html">Back to EQEase</a><a href="terms.html?lang=en">Terms of use</a><a href="impressum.html?lang=en">Legal notice</a></nav>
+<h1>Privacy at EQEase</h1>
+<p class="date"><time datetime="2026-12-27">Updated 27 December 2026</time></p>
+<details><summary>Contents</summary><nav><a href="#en-1">1. Controller and scope</a>
+<a href="#en-2">2. Visiting the website</a>
+<a href="#en-3">3. Sign-in and profile</a>
+<a href="#en-4">4. Learning, energy and purchases</a>
+<a href="#en-5">5. Visibility and notifications</a>
+<a href="#en-6">6. Dictation and device access</a>
+<a href="#en-7">7. Optional video ads</a>
+<a href="#en-8">8. Contact, feedback and reports</a>
+<a href="#en-9">9. Recipients and processing outside the EEA</a>
+<a href="#en-10">10. Retention and deletion</a>
+<a href="#en-11">11. Your rights</a></nav></details>
+<h2 id="en-1">1. Controller and scope</h2>
+<p>Louis Daub<br>
+Münsterstraße 12<br>
+88662 Überlingen<br>
+Germany<br>
+<a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
+<p>This policy covers the EQEase app, website and related information pages. It also describes features shown as a preview of version 1.1. Processing specific to a feature only starts when it is available in your version and used.</p>
+<h2 id="en-2">2. Visiting the website</h2>
+<p>GitHub Pages serves these pages. Your browser connects to GitHub and sends information including your IP address, the time, the requested address and technical HTTP information. GitHub logs IP addresses for security. Our legitimate interest is to run these pages safely and reliably (Article 6(1)(f) GDPR). GitHub controls its logs and retains them as needed to provide and secure the service and comply with legal obligations. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
+<p>These pages use system fonts and have no embedded advertising or analytics tools and no tracking cookies of our own. The language follows the link selected or the browser language. External links, such as the App Store, connect to the relevant service when you follow them.</p>
+<h2 id="en-3">3. Sign-in and profile</h2>
+<p>An account, username and exam selection are required for your personal learning path. You can visit the website without an account.</p>
+<ul><li>Firebase Authentication processes your identifier, sign-in method and, where applicable, email address and authentication data. Apple or Google may provide your provider identifier, name and shared email address. Apple may provide a forwarding address.</li><li>We store your profile name, friend code, chosen exam, avatar and rank if applicable, creation and activity times and, from version 1.1, setup status. When you expressly accept the terms, we record the version and server time for that account.</li><li>IP addresses, technical sign-in data and app attestation information help secure access and prevent misuse. We use Firebase App Check and, on supported devices, Apple App Attest for this purpose.</li></ul>
+<p>Processing account and profile data is necessary to perform our agreement (Article 6(1)(b) GDPR). Security and maintaining evidence of the agreement are legitimate interests (point (f)). Accepting the terms is separate from consent to advertising.</p>
+<h2 id="en-4">4. Learning, energy and purchases</h2>
+<p>We process exam, chapter, topic and question identifiers, attempt times, correct or incorrect status, error categories, review progress, due dates, completed levels, XP, streaks, statistics and energy including recharge times. We use these for your study plan, reviews and synchronisation (Article 6(1)(b) GDPR). Choosing the next exercise has no legal or similarly significant effects.</p>
+<p>Language and audio settings, local notes, writing drafts and the personal case law collection remain on your device within the app. Regular attempt synchronisation does not send the text of written answers. Some local data cannot be recovered on another device.</p>
+<p>Apple handles billing. To verify and credit purchases we process product, transaction and original transaction identifiers, an account link, purchase, expiry or revocation details where applicable, subscription status, balance and total credited purchases. Apple does not give us your full card details. The legal bases are contract performance and our legitimate interest in preventing duplicate grants and abuse (Article 6(1)(b) and (f) GDPR).</p>
+<h2 id="en-5">5. Visibility and notifications</h2>
+<ul><li>Signed-in users can see your username and friend code for search purposes. Choose a nickname. Confirmed friends may see statistics and parts of your history, such as XP and streaks.</li><li>When you join an arena, duel or shared quest, we process invitations, membership, periods, results, rewards and waiting periods. Participants see names, avatars and ranks where applicable, and progress related to the competition.</li><li>When you share a case law record, we send the sequence of questions and your answers to the server for scoring. We store best results with timing information by edition and series for confirmed friends.</li><li>If notifications are enabled, we use an installation identifier, push token, platform, language, account identifier and your preferences for friend requests, duels and shared quests. Firebase Cloud Messaging and Apple Push Notification service handle delivery. Notifications may appear on the lock screen.</li></ul>
+<p>We provide these social features and requested notifications as part of our agreement (Article 6(1)(b) GDPR). Where consent is required, point (a) applies. You can turn notifications off in the app and iOS.</p>
+<h2 id="en-6">6. Dictation and device access</h2>
+<p>Optional dictation uses the microphone and Apple speech recognition with your permission. <strong>From version 1.1</strong> EQEase only requests on-device recognition. You can type if local recognition is unavailable. In older versions Apple may process speech on its servers. EQEase does not store audio recordings on its own servers. Dictation through the iOS keyboard is governed by Apple’s settings.</p>
+<p>You can revoke permissions at any time in iOS. The legal basis for optional processing is Article 6(1)(a) GDPR. Where applicable, section 25 of the German TDDDG governs storage on and access to your device. Operations strictly necessary for a function you expressly request fall within the statutory exception. We obtain the necessary consent for other access.</p>
+<h2 id="en-7">7. Optional video ads</h2>
+<p>We use Google AdMob to finance free access with optional video ads and Google’s User Messaging Platform for privacy choices. Connection, device and consent data may be processed when checking which options to present. Ads may be preloaded when available.</p>
+<p>When delivering and measuring ads, Google may process IP address, approximate region, device and operating system, language, app version, pseudonymous identifiers, ad views and interactions, completion, diagnostic and security signals. Cross-app tracking and access to the advertising identifier also require iOS permission. Depending on your choices, limited ads or no ads may be available.</p>
+<p>Advertising and device access requiring consent rely on your consent (Article 6(1)(a) GDPR and section 25(1) TDDDG). Point (c) applies to evidence required to comply with legal obligations. Point (f) covers necessary operation, IT security and fraud prevention where permitted. Change your choices through the app’s available privacy options and iOS tracking settings. See <a href="https://policies.google.com/technologies/partner-sites">Google’s information about partner sites and apps</a>.</p>
+<h2 id="en-8">8. Contact, feedback and reports</h2>
+<p>When you contact us we process the information you provide and your message. Reports in the app include account identifier, time, language, version and build and, as applicable, the question identifier, prompt, chapter, source and outcome or the available ad reference. We respond, investigate and correct errors (Article 6(1)(b) or (f) GDPR). Please do not send confidential case files, login credentials or full payment details.</p>
+<h2 id="en-9">9. Recipients and processing outside the EEA</h2>
+<p>Google provides Firebase Authentication, Cloud Firestore, Cloud Functions, App Check and Cloud Messaging for sign-in, storage, backend operations and notifications. We use Gmail for support. Depending on the feature, Apple, Google Sign-In, Google AdMob, advertising partners listed in the consent dialogue and GitHub are also involved. Depending on the service, they act as processors or as independent controllers for their own purposes.</p>
+<p>Processing may take place in the United States. For transfers outside the EEA, the relevant safeguards may include European Commission adequacy decisions such as the EU-US Data Privacy Framework for actively certified recipients, or appropriate safeguards such as EU standard contractual clauses and necessary additional measures. You can request details and a copy of the specific safeguards from us. See <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://policies.google.com/privacy">Google</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
+<h2 id="en-10">10. Retention and deletion</h2>
+<p>We retain account information, progress, social data, evidence of the agreement and purchase links for the life of your account. You can delete your account in settings. The service removes your active profile, associated learning and purchase data, friendships, feedback and notification links. The device used to delete the account removes its local account store. Signing out alone leaves local progress in place. Copies on other devices and in device backups may remain.</p>
+<p>According to Google, Firebase Authentication retains logged IP addresses for a few weeks. After deletion is initiated, removal of other authentication data from live and backup systems can take up to 180 days. SDK installation identifiers are separate from the account identifier. Removing a push association does not automatically delete the Firebase installation identifier. Apple manages purchases and subscriptions separately.</p>
+<p>We retain support correspondence for as long as needed to address the request. Security logs help investigate faults and abuse. Retention depends on the incident and the service’s retention rules. If we have legal retention duties or need evidence for claims, we keep only the necessary data until the legal period expires or the claims are resolved (Article 6(1)(c) or (f) GDPR).</p>
+<h2 id="en-11">11. Your rights</h2>
+<p>You can request access, correction, erasure, restriction and portability within the scope of applicable law. You may withdraw consent at any time for the future without affecting the lawfulness of processing before withdrawal.</p>
+<p><strong>You may object</strong> to processing based on legitimate interests for reasons relating to your particular situation. You may object to direct marketing at any time without giving reasons.</p>
+<p>Contact <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>. You may complain to a supervisory authority, particularly where you live, work or believe a violation occurred. In Baden-Württemberg this is the <a href="https://www.baden-wuerttemberg.datenschutz.de/">State Commissioner for Data Protection and Freedom of Information</a>.</p>
+<footer><a href="#top">Back to top ↑</a><a href="https://daublo.github.io/en.html">Back to EQEase</a><a href="terms.html?lang=en">Terms of use</a><a href="impressum.html?lang=en">Legal notice</a></footer>
+</article>
+<article id="fr" lang="fr" data-document="privacy">
+<nav class="crumbs"><a href="https://daublo.github.io/fr.html">Retour à l’accueil</a><a href="terms.html?lang=fr">Conditions d’utilisation</a><a href="impressum.html?lang=fr">Mentions légales</a></nav>
+<h1>Confidentialité chez EQEase</h1>
+<p class="date"><time datetime="2026-12-27">Mise à jour du 27 décembre 2026</time></p>
+<details><summary>Sommaire</summary><nav><a href="#fr-1">1. Responsable du traitement et champ d’application</a>
+<a href="#fr-2">2. Visite du site</a>
+<a href="#fr-3">3. Connexion et profil</a>
+<a href="#fr-4">4. Apprentissage, énergie et achats</a>
+<a href="#fr-5">5. Visibilité et notifications</a>
+<a href="#fr-6">6. Dictée et accès à l’appareil</a>
+<a href="#fr-7">7. Vidéos publicitaires facultatives</a>
+<a href="#fr-8">8. Contact, commentaires et signalements</a>
+<a href="#fr-9">9. Destinataires et traitements hors de l’EEE</a>
+<a href="#fr-10">10. Conservation et suppression</a>
+<a href="#fr-11">11. Vos droits</a></nav></details>
+<h2 id="fr-1">1. Responsable du traitement et champ d’application</h2>
+<p>Louis Daub<br>
+Münsterstraße 12<br>
+88662 Überlingen<br>
+Allemagne<br>
+<a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a></p>
+<p>La présente politique couvre l’app EQEase, le site et les pages d’information associées. Elle décrit aussi les fonctions de la version 1.1 présentées en avant-première. Le traitement propre à une fonction commence lorsqu’elle est disponible dans votre version et utilisée.</p>
+<h2 id="fr-2">2. Visite du site</h2>
+<p>GitHub Pages héberge les pages. Votre navigateur se connecte à GitHub et lui transmet notamment l’adresse IP, l’heure, l’adresse demandée et des informations techniques HTTP. GitHub enregistre les adresses IP pour la sécurité. Notre intérêt légitime est de fournir un site sûr et fiable (art. 6, par. 1, point f du RGPD). GitHub gère ses journaux pendant la durée nécessaire à la fourniture du service, à sa sécurité et au respect des obligations légales. Consultez la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>.</p>
+<p>Les pages utilisent les polices du système, sans outil intégré de publicité ou de mesure d’audience ni cookie de suivi propre au site. La langue dépend du lien choisi ou du navigateur. Les liens externes, par exemple vers l’App Store, ouvrent le service concerné lorsque vous les suivez.</p>
+<h2 id="fr-3">3. Connexion et profil</h2>
+<p>Un compte, un nom d’utilisateur et une épreuve sont nécessaires à votre parcours personnel. Aucun compte n’est requis pour consulter le site.</p>
+<ul><li>Firebase Authentication traite votre identifiant, le mode de connexion et, le cas échéant, votre adresse électronique et vos données d’authentification. Apple ou Google peuvent fournir un identifiant, un nom et l’adresse que vous partagez. Apple peut fournir une adresse relais.</li><li>Nous conservons le nom du profil, le code ami, l’épreuve, éventuellement l’avatar et le rang, les dates de création et d’activité et, à partir de la version 1.1, l’état de la configuration. En cas d’acceptation expresse des conditions, nous enregistrons la version et l’horodatage du serveur pour ce compte.</li><li>L’adresse IP, les informations techniques de connexion et les éléments d’attestation de l’app aident à protéger l’accès et à prévenir les abus. Nous utilisons notamment Firebase App Check et Apple App Attest sur les appareils compatibles.</li></ul>
+<p>Le compte et le profil servent à exécuter le contrat (art. 6, par. 1, point b du RGPD). La protection du service et la conservation d’une preuve du contrat sont des intérêts légitimes (point f). L’acceptation des conditions est distincte du consentement publicitaire.</p>
+<h2 id="fr-4">4. Apprentissage, énergie et achats</h2>
+<p>Nous traitons les identifiants d’épreuve, de chapitre, de thème et de question, les dates des tentatives, les résultats corrects ou incorrects, les catégories d’erreur, les révisions et échéances, les niveaux terminés, les XP, les séries, les statistiques et l’énergie avec les heures de recharge. Ces données servent à la planification, aux révisions et à la synchronisation (art. 6, par. 1, point b du RGPD). La sélection de l’exercice suivant n’a pas d’effet juridique ou d’effet significatif comparable.</p>
+<p>La langue, les préférences audio, les notes locales, les brouillons et la collection personnelle de jurisprudence restent dans l’app sur votre appareil. La synchronisation habituelle des tentatives ne transmet pas le texte de vos réponses rédigées. Certaines données locales ne sont pas récupérables sur un autre appareil.</p>
+<p>Apple traite les paiements. Pour vérifier et créditer les achats, nous traitons les identifiants de produit, de transaction et de transaction initiale, le lien avec le compte, les informations d’achat et, le cas échéant, d’expiration ou de révocation, l’état de l’abonnement, le solde et le total crédité. Apple ne nous fournit pas vos coordonnées bancaires complètes. Les bases sont l’exécution du contrat et l’intérêt légitime à prévenir les doubles crédits et les abus (art. 6, par. 1, points b et f du RGPD).</p>
+<h2 id="fr-5">5. Visibilité et notifications</h2>
+<ul><li>Les utilisateurs connectés peuvent voir votre nom d’utilisateur et votre code ami pour la recherche. Choisissez un pseudonyme. Les amis confirmés voient certaines statistiques et parties de l’historique, comme les XP et les séries.</li><li>Pour l’arène, les duels et les missions communes, nous traitons les invitations, les groupes, les périodes, les résultats, les récompenses et les délais d’attente. Les participants voient les noms et, le cas échéant, les avatars, les rangs et la progression liée à la compétition.</li><li>Si vous partagez un record de jurisprudence, l’ordre des questions et vos réponses sont transmis au serveur pour évaluation. Les meilleurs résultats et les indications de temps sont enregistrés par édition et par série pour les amis confirmés.</li><li>Si les notifications sont autorisées, nous utilisons l’identifiant d’installation, le jeton de notification, la plateforme, la langue, l’identifiant de compte et vos préférences pour les demandes d’amitié, les duels et les missions communes. Firebase Cloud Messaging et Apple Push Notification service assurent la livraison. Des notifications peuvent apparaître sur l’écran verrouillé.</li></ul>
+<p>Nous fournissons ces fonctions sociales et les notifications demandées au titre du contrat (art. 6, par. 1, point b du RGPD). Lorsqu’un consentement est nécessaire, le point a s’applique. Vous pouvez désactiver les notifications dans l’app et dans iOS.</p>
+<h2 id="fr-6">6. Dictée et accès à l’appareil</h2>
+<p>La dictée facultative utilise le microphone et la reconnaissance vocale d’Apple avec votre autorisation. <strong>À partir de la version 1.1</strong>, EQEase exige un traitement local sur l’appareil. Si cette fonction est indisponible, vous pouvez saisir votre texte. Dans les versions antérieures, Apple peut traiter le son sur ses serveurs. EQEase ne conserve aucun enregistrement audio sur ses propres serveurs. La dictée du clavier iOS dépend des réglages Apple.</p>
+<p>Vous pouvez retirer les autorisations dans iOS à tout moment. Ce traitement facultatif repose sur l’art. 6, par. 1, point a du RGPD. Le cas échéant, l’article 25 de la loi allemande TDDDG s’applique au stockage et à l’accès sur l’appareil. Les opérations strictement nécessaires à une fonction expressément demandée relèvent de l’exception légale. Nous recueillons les consentements nécessaires aux autres accès.</p>
+<h2 id="fr-7">7. Vidéos publicitaires facultatives</h2>
+<p>Google AdMob permet de financer l’offre gratuite par des vidéos facultatives. La plateforme User Messaging Platform de Google gère les choix de confidentialité. Des informations de connexion, d’appareil et de consentement peuvent être traitées lors de la détermination des choix à proposer. Des annonces peuvent être préchargées lorsqu’elles sont disponibles.</p>
+<p>Pour diffuser et mesurer les publicités, Google peut traiter l’adresse IP, la région approximative, l’appareil, le système, la langue, la version de l’app, des identifiants pseudonymes, les vues et interactions ainsi que des signaux de réalisation, de diagnostic et de sécurité. Le suivi entre apps et l’accès à l’identifiant publicitaire nécessitent aussi l’autorisation d’iOS. Vos choix peuvent limiter les annonces disponibles ou les rendre indisponibles.</p>
+<p>La publicité et les accès soumis à consentement reposent sur celui-ci (art. 6, par. 1, point a du RGPD et art. 25, par. 1 du TDDDG). Le point c s’applique aux justificatifs légalement requis. Le point f couvre le fonctionnement nécessaire, la sécurité informatique et la prévention de la fraude dans les limites autorisées. Vous pouvez modifier vos choix via les options de confidentialité disponibles dans l’app et les réglages de suivi d’iOS. Voir <a href="https://policies.google.com/technologies/partner-sites">Google sur les sites et apps partenaires</a>.</p>
+<h2 id="fr-8">8. Contact, commentaires et signalements</h2>
+<p>Nous traitons les informations communiquées et votre message. Dans l’app s’y ajoutent l’identifiant du compte, la date, la langue, la version et le numéro de compilation et, selon le cas, l’identifiant et le texte de la question, le chapitre, la source et le résultat ou la référence publicitaire disponible. Nous répondons, examinons les signalements et corrigeons les erreurs (art. 6, par. 1, point b ou f du RGPD). N’envoyez aucun dossier confidentiel, identifiant secret ou numéro de paiement complet.</p>
+<h2 id="fr-9">9. Destinataires et traitements hors de l’EEE</h2>
+<p>Google fournit Firebase Authentication, Cloud Firestore, Cloud Functions, App Check et Cloud Messaging pour la connexion, le stockage, les opérations serveur et les notifications. Nous utilisons Gmail pour l’assistance. Selon la fonction, Apple, Google Sign-In, Google AdMob, les partenaires publicitaires indiqués lors du recueil du consentement et GitHub interviennent aussi. Selon le service, ils agissent comme sous-traitants ou responsables distincts pour leurs finalités propres.</p>
+<p>Un traitement aux États-Unis est possible. Pour les transferts hors de l’EEE, les mécanismes applicables peuvent inclure les décisions d’adéquation de la Commission européenne, notamment le cadre UE-États-Unis de protection des données pour les destinataires dont la certification est active, ou des garanties appropriées telles que les clauses contractuelles types de l’UE et les mesures complémentaires nécessaires. Vous pouvez nous demander les détails et une copie des garanties concrètes. Voir <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://policies.google.com/privacy">Google</a> et <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
+<h2 id="fr-10">10. Conservation et suppression</h2>
+<p>Nous conservons les données de compte, la progression, les données sociales, la preuve du contrat et les liens avec les achats pendant la durée du compte. Vous pouvez supprimer ce dernier dans les réglages. Le service retire le profil actif, les données d’apprentissage et d’achat associées, les amitiés, les commentaires et les liens de notification. Le stockage local du compte est supprimé sur l’appareil utilisé pour la suppression. La déconnexion seule conserve la progression locale. Des copies sur d’autres appareils et dans des sauvegardes peuvent subsister.</p>
+<p>Selon Google, Firebase Authentication conserve les adresses IP journalisées pendant quelques semaines. Une fois la suppression lancée, le retrait des autres données d’authentification des systèmes actifs et des sauvegardes peut prendre jusqu’à 180 jours. Les identifiants d’installation des SDK sont distincts de celui du compte. Supprimer un lien de notification ne supprime pas automatiquement l’identifiant d’installation Firebase. Apple gère les achats et abonnements séparément.</p>
+<p>Les échanges d’assistance sont conservés le temps nécessaire au traitement. Les journaux de sécurité servent à examiner les dysfonctionnements et les abus. Leur durée dépend de l’incident et des règles du service. En cas d’obligation légale de conservation ou de nécessité de preuve, seules les données requises sont gardées jusqu’au terme du délai légal ou au règlement des réclamations (art. 6, par. 1, point c ou f du RGPD).</p>
+<h2 id="fr-11">11. Vos droits</h2>
+<p>Vous disposez des droits d’accès, de rectification, d’effacement, de limitation et de portabilité dans les conditions légales. Vous pouvez retirer votre consentement à tout moment pour l’avenir sans remettre en cause la licéité du traitement antérieur.</p>
+<p><strong>Vous pouvez vous opposer</strong> au traitement fondé sur des intérêts légitimes pour des motifs liés à votre situation particulière. Vous pouvez vous opposer à tout moment à la prospection directe sans justification.</p>
+<p>Contactez <a href="mailto:daubsystems@gmail.com">daubsystems@gmail.com</a>. Vous pouvez déposer une réclamation auprès d’une autorité de contrôle, notamment dans votre pays de résidence, sur votre lieu de travail ou sur le lieu de l’infraction présumée. Dans le Bade-Wurtemberg, il s’agit du <a href="https://www.baden-wuerttemberg.datenschutz.de/">commissaire régional à la protection des données et à la liberté d’information</a>.</p>
+<footer><a href="#top">Haut de page ↑</a><a href="https://daublo.github.io/fr.html">Retour à l’accueil</a><a href="terms.html?lang=fr">Conditions d’utilisation</a><a href="impressum.html?lang=fr">Mentions légales</a></footer>
+</article>
+</main>
+<script>
+  (function () {
+    const lang = new URLSearchParams(location.search).get("lang");
+    const anchor = location.hash.slice(1).split("-")[0];
+    const browser = (navigator.language || "").toLowerCase().split("-")[0];
+    const selected = [lang, anchor, browser, "en"].find(code => ["de", "en", "fr"].includes(code));
+    document.documentElement.lang = selected;
+    document.querySelectorAll("article").forEach(article => { article.hidden = article.lang !== selected; });
+    document.querySelector('[data-language="' + selected + '"]').setAttribute("aria-current","page");
+    document.querySelector(".brand").href = "https://daublo.github.io/" + (selected === "de" ? "" : selected + ".html");
+    document.title = document.querySelector("article:not([hidden]) h1").textContent + " · EQEase";
+  })();
+</script>
 </body>
 </html>
